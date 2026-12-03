@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T04:19:18.243Z",
+  "generatedAt": "2026-12-03T04:18:34.661Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -19,24 +19,24 @@
     "Finanzen": 0
   },
   "countsMatchingBeforeLimit": {
-    "Wohnungswirtschaft": 59,
+    "Wohnungswirtschaft": 60,
     "Makler": 43,
-    "Regulierung": 27,
-    "Energie": 72
+    "Regulierung": 28,
+    "Energie": 74
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 70,
+      "KI": 72,
       "Prozesse": 33
     },
-    "excludedCategoryTotal": 121,
+    "excludedCategoryTotal": 123,
     "softSpainNotMakler": 1,
-    "softPureTechAi": 28,
-    "softFinanzenNotImmo": 69,
-    "softTotal": 98
+    "softPureTechAi": 29,
+    "softFinanzenNotImmo": 70,
+    "softTotal": 100
   },
-  "totalMatching": 201,
+  "totalMatching": 205,
   "limitPerCategory": 8,
   "articles": [
     {
@@ -144,6 +144,19 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "Gebäudetyp E: Kabinett beschließt einfacheres Bauen – Vermieter müssen auf Basisstandard hinweisen",
+      "slug": "gebaeudetyp-e-kabinettsbeschluss",
+      "date": "2026-12-02",
+      "updated": "2026-12-02",
+      "category": "Wohnungswirtschaft",
+      "teaser": "Wohnungswirtschaft: „Gebäudetyp E: Kabinett beschließt einfacheres Bauen – Vermieter müssen auf Basisstandard hinwe…“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/gebaeudetyp-e-kabinettsbeschluss/",
+      "sourceFile": "2026-12-02-gebaeudetyp-e-kabinettsbeschluss.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "Bauaufträge brechen im September um 16,1 Prozent ein – Hochbau auch im Vorjahresvergleich im Minus",
       "slug": "bauauftragseingang-september-2026",
       "date": "2026-11-26",
@@ -235,15 +248,28 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Bayern genehmigt 4,9 Prozent mehr Wohnungen – Städte fallen zurück",
-      "slug": "bayern-baugenehmigungen-q3-2026",
-      "date": "2026-11-08",
-      "updated": "2026-11-08",
-      "category": "Wohnungswirtschaft",
-      "teaser": "Wohnungswirtschaft: „Bayern genehmigt 4,9 Prozent mehr Wohnungen – Städte fallen zurück“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Börsenstrom im November 2026 so teuer wie seit Ende 2022 nicht: Monatsmittel bei 23,72 Cent je Kilowattstunde",
+      "slug": "boersenstrompreis-november-2026",
+      "date": "2026-12-02",
+      "updated": "2026-12-02",
+      "category": "Energie",
+      "teaser": "Energie: „Börsenstrom im November 2026 so teuer wie seit Ende 2022 nicht: Monatsmittel bei 23,72 Cent je Kilowattst…“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bayern-baugenehmigungen-q3-2026/",
-      "sourceFile": "2026-11-08-bayern-baugenehmigungen-q3-2026.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/boersenstrompreis-november-2026/",
+      "sourceFile": "2026-12-02-boersenstrompreis-november-2026.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
+      "title": "Gasspeicher zu Dezemberbeginn bei 52 Prozent – Bundesnetzagentur und DIW sehen keine Mangellage",
+      "slug": "gasspeicher-dezember-2026-diw-bnetza",
+      "date": "2026-12-02",
+      "updated": "2026-12-02",
+      "category": "Energie",
+      "teaser": "Energie: „Gasspeicher zu Dezemberbeginn bei 52 Prozent – Bundesnetzagentur und DIW sehen keine Mangellage“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/gasspeicher-dezember-2026-diw-bnetza/",
+      "sourceFile": "2026-12-02-gasspeicher-dezember-2026-diw-bnetza.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -326,28 +352,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Solarstrom steuert 2026 erstmals auf mehr als 100 Terawattstunden zu",
-      "slug": "solarstrom-100-terawattstunden-2026",
-      "date": "2026-11-14",
-      "updated": "2026-11-14",
-      "category": "Energie",
-      "teaser": "Energie: „Solarstrom steuert 2026 erstmals auf mehr als 100 Terawattstunden zu“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Kabinett beschließt Spritpreisdeckel: tägliche Höchstpreise für Benzin und Diesel ab Januar 2027",
+      "slug": "spritpreisdeckel-kabinettsbeschluss",
+      "date": "2026-12-02",
+      "updated": "2026-12-02",
+      "category": "Regulierung",
+      "teaser": "Regulierung: „Kabinett beschließt Spritpreisdeckel: tägliche Höchstpreise für Benzin und Diesel ab Januar 2027“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/solarstrom-100-terawattstunden-2026/",
-      "sourceFile": "2026-11-14-solarstrom-100-terawattstunden-2026.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Agora fordert direkte Beschwerderechte für Fernwärmemieter",
-      "slug": "agora-waermenetzpaket-mieterschutz",
-      "date": "2026-11-13",
-      "updated": "2026-11-13",
-      "category": "Energie",
-      "teaser": "Energie: „Agora fordert direkte Beschwerderechte für Fernwärmemieter“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/agora-waermenetzpaket-mieterschutz/",
-      "sourceFile": "2026-11-13-agora-waermenetzpaket-mieterschutz.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/spritpreisdeckel-kabinettsbeschluss/",
+      "sourceFile": "2026-12-02-spritpreisdeckel-kabinettsbeschluss.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -439,19 +452,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/wohngeld-anhoerung-kuerzungen-grundsicherung/",
       "sourceFile": "2026-11-05-wohngeld-anhoerung-kuerzungen.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "TKG-Anhörung: Streit um bis zu 540 Euro Glasfaserentgelt je Wohnung",
-      "slug": "tkg-anhoerung-glasfaserentgelt-540-euro",
-      "date": "2026-11-04",
-      "updated": "2026-11-04",
-      "category": "Regulierung",
-      "teaser": "Regulierung: „TKG-Anhörung: Streit um bis zu 540 Euro Glasfaserentgelt je Wohnung“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/tkg-anhoerung-glasfaserentgelt-540-euro/",
-      "sourceFile": "2026-11-04-tkg-anhoerung-glasfaserentgelt.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     }

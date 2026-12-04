@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T04:18:34.661Z",
+  "generatedAt": "2026-12-04T04:13:07.922Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -19,24 +19,24 @@
     "Finanzen": 0
   },
   "countsMatchingBeforeLimit": {
-    "Wohnungswirtschaft": 60,
+    "Wohnungswirtschaft": 61,
     "Makler": 43,
-    "Regulierung": 28,
-    "Energie": 74
+    "Regulierung": 29,
+    "Energie": 75
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 72,
-      "Prozesse": 33
+      "KI": 73,
+      "Prozesse": 36
     },
-    "excludedCategoryTotal": 123,
+    "excludedCategoryTotal": 127,
     "softSpainNotMakler": 1,
     "softPureTechAi": 29,
-    "softFinanzenNotImmo": 70,
-    "softTotal": 100
+    "softFinanzenNotImmo": 72,
+    "softTotal": 102
   },
-  "totalMatching": 205,
+  "totalMatching": 208,
   "limitPerCategory": 8,
   "articles": [
     {
@@ -144,6 +144,19 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "EH55-Plus ist beendet: Fördertopf für energieeffiziente Neubauten leer, keine Fortsetzung 2027",
+      "slug": "eh55-plus-foerderstopp",
+      "date": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "Wohnungswirtschaft",
+      "teaser": "Wohnungswirtschaft: „EH55-Plus ist beendet: Fördertopf für energieeffiziente Neubauten leer, keine Fortsetzung 2027“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eh55-plus-foerderstopp/",
+      "sourceFile": "2026-12-03-eh55-plus-foerderstopp.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "Gebäudetyp E: Kabinett beschließt einfacheres Bauen – Vermieter müssen auf Basisstandard hinweisen",
       "slug": "gebaeudetyp-e-kabinettsbeschluss",
       "date": "2026-12-02",
@@ -235,15 +248,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "vdp: Neuvertragsmieten steigen um 3,5 Prozent, Wohnimmobilienpreise stagnieren",
-      "slug": "vdp-mietanstieg-immobilienpreise-q3",
-      "date": "2026-11-10",
-      "updated": "2026-11-10",
-      "category": "Wohnungswirtschaft",
-      "teaser": "Wohnungswirtschaft: „vdp: Neuvertragsmieten steigen um 3,5 Prozent, Wohnimmobilienpreise stagnieren“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "EEG-Novelle und Netzpaket: Koalition behält Einspeisevergütung für kleine Dachanlagen und ersetzt Redispatch-Vorbehalt",
+      "slug": "eeg-netzpaket-koalitionseinigung",
+      "date": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "Energie",
+      "teaser": "Energie: „EEG-Novelle und Netzpaket: Koalition behält Einspeisevergütung für kleine Dachanlagen und ersetzt Redispa…“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/vdp-mietanstieg-immobilienpreise-q3/",
-      "sourceFile": "2026-11-10-vdp-mietanstieg-immobilienpreise-q3.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eeg-netzpaket-koalitionseinigung/",
+      "sourceFile": "2026-12-03-eeg-netzpaket-koalitionseinigung.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -339,15 +352,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Koalition will Stromsteuer 2027 für alle auf EU-Mindestniveau senken",
-      "slug": "stromsteuer-2027-koalition",
-      "date": "2026-11-18",
-      "updated": "2026-11-18",
-      "category": "Energie",
-      "teaser": "Energie: „Koalition will Stromsteuer 2027 für alle auf EU-Mindestniveau senken“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Betrugswerbung auf Facebook und Instagram: EU-Kommission sieht vorläufig DSA-Verstoß bei Meta",
+      "slug": "eu-kommission-meta-dsa-betrugswerbung",
+      "date": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "Regulierung",
+      "teaser": "Regulierung: „Betrugswerbung auf Facebook und Instagram: EU-Kommission sieht vorläufig DSA-Verstoß bei Meta“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/stromsteuer-2027-koalition/",
-      "sourceFile": "2026-11-18-stromsteuer-2027-koalition.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-kommission-meta-dsa-betrugswerbung/",
+      "sourceFile": "2026-12-03-eu-kommission-meta-dsa-betrugswerbung.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -439,19 +452,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundestag-elektromobilitaetsgesetz-sonderrechte-2035/",
       "sourceFile": "2026-11-05-bundestag-elektromobilitaetsgesetz-2035.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Wohngeld-Anhörung: Verbände warnen vor Wechseln in die Grundsicherung",
-      "slug": "wohngeld-anhoerung-kuerzungen-grundsicherung",
-      "date": "2026-11-05",
-      "updated": "2026-11-05",
-      "category": "Regulierung",
-      "teaser": "Regulierung: „Wohngeld-Anhörung: Verbände warnen vor Wechseln in die Grundsicherung“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/wohngeld-anhoerung-kuerzungen-grundsicherung/",
-      "sourceFile": "2026-11-05-wohngeld-anhoerung-kuerzungen.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     }

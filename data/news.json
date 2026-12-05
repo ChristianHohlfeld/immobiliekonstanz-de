@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:13:07.922Z",
+  "generatedAt": "2026-12-05T04:13:27.204Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -19,24 +19,24 @@
     "Finanzen": 0
   },
   "countsMatchingBeforeLimit": {
-    "Wohnungswirtschaft": 61,
+    "Wohnungswirtschaft": 62,
     "Makler": 43,
-    "Regulierung": 29,
-    "Energie": 75
+    "Regulierung": 30,
+    "Energie": 78
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 73,
+      "KI": 75,
       "Prozesse": 36
     },
-    "excludedCategoryTotal": 127,
+    "excludedCategoryTotal": 129,
     "softSpainNotMakler": 1,
     "softPureTechAi": 29,
-    "softFinanzenNotImmo": 72,
-    "softTotal": 102
+    "softFinanzenNotImmo": 73,
+    "softTotal": 103
   },
-  "totalMatching": 208,
+  "totalMatching": 213,
   "limitPerCategory": 8,
   "articles": [
     {
@@ -144,6 +144,19 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "Evonik verkauft letzte Vivawest-Anteile für 460 Millionen Euro – IG BCE stockt auf",
+      "slug": "evonik-verkauft-vivawest-restanteile",
+      "date": "2026-12-04",
+      "updated": "2026-12-04",
+      "category": "Wohnungswirtschaft",
+      "teaser": "Wohnungswirtschaft: „Evonik verkauft letzte Vivawest-Anteile für 460 Millionen Euro – IG BCE stockt auf“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/evonik-verkauft-vivawest-restanteile/",
+      "sourceFile": "2026-12-04-evonik-verkauft-vivawest-restanteile.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "EH55-Plus ist beendet: Fördertopf für energieeffiziente Neubauten leer, keine Fortsetzung 2027",
       "slug": "eh55-plus-foerderstopp",
       "date": "2026-12-03",
@@ -235,15 +248,41 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Koalition nimmt Wohngeldkürzungen zurück – Erhöhung 2027 bleibt aus",
-      "slug": "wohngeld-kuerzung-zurueckgenommen",
-      "date": "2026-11-13",
-      "updated": "2026-11-13",
-      "category": "Wohnungswirtschaft",
-      "teaser": "Wohnungswirtschaft: „Koalition nimmt Wohngeldkürzungen zurück – Erhöhung 2027 bleibt aus“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "EEG-Reform: Bundestag stimmt kommende Woche nicht ab – Förderlücke ab Januar rückt näher",
+      "slug": "eeg-reform-verabschiedung-vertagt-foerderluecke",
+      "date": "2026-12-04",
+      "updated": "2026-12-04",
+      "category": "Energie",
+      "teaser": "Energie: „EEG-Reform: Bundestag stimmt kommende Woche nicht ab – Förderlücke ab Januar rückt näher“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/wohngeld-kuerzung-zurueckgenommen/",
-      "sourceFile": "2026-11-13-wohngeld-kuerzung-zurueckgenommen.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eeg-reform-verabschiedung-vertagt-foerderluecke/",
+      "sourceFile": "2026-12-04-eeg-reform-verabschiedung-vertagt-foerderluecke.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
+      "title": "Dunkelflaute: Börsenstrompreis erreicht mit 994 Euro je Megawattstunde Rekordwert",
+      "slug": "strompreis-rekord-dunkelflaute-994-euro",
+      "date": "2026-12-04",
+      "updated": "2026-12-04",
+      "category": "Energie",
+      "teaser": "Energie: „Dunkelflaute: Börsenstrompreis erreicht mit 994 Euro je Megawattstunde Rekordwert“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/strompreis-rekord-dunkelflaute-994-euro/",
+      "sourceFile": "2026-12-04-strompreis-rekord-dunkelflaute-994-euro.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
+      "title": "Ultranet: Erste Nord-Süd-Gleichstromleitung nimmt den Betrieb auf",
+      "slug": "ultranet-erster-gleichstromfluss",
+      "date": "2026-12-04",
+      "updated": "2026-12-04",
+      "category": "Energie",
+      "teaser": "Energie: „Ultranet: Erste Nord-Süd-Gleichstromleitung nimmt den Betrieb auf“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/ultranet-erster-gleichstromfluss/",
+      "sourceFile": "2026-12-04-ultranet-erster-gleichstromfluss.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -313,41 +352,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Bundesnetzagentur: Beirat schlägt Klaus Müller für zweite Amtszeit bis 2032 vor",
-      "slug": "bundesnetzagentur-klaus-mueller-zweite-amtszeit",
-      "date": "2026-11-25",
-      "updated": "2026-11-25",
-      "category": "Energie",
-      "teaser": "Energie: „Bundesnetzagentur: Beirat schlägt Klaus Müller für zweite Amtszeit bis 2032 vor“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Baugesetzbuch: Koalition gibt Wohnungsbau bundesweit Vorrang",
+      "slug": "baugb-novelle-koalitionseinigung-vorrang-wohnungsbau",
+      "date": "2026-12-04",
+      "updated": "2026-12-04",
+      "category": "Regulierung",
+      "teaser": "Regulierung: „Baugesetzbuch: Koalition gibt Wohnungsbau bundesweit Vorrang“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundesnetzagentur-klaus-mueller-zweite-amtszeit/",
-      "sourceFile": "2026-11-25-bundesnetzagentur-klaus-mueller-zweite-amtszeit.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Haushaltsausschuss verankert Stromsteuersenkung – Versorger sollen Entlastung weitergeben müssen",
-      "slug": "stromsteuer-haushaltsausschuss-weitergabepflicht",
-      "date": "2026-11-25",
-      "updated": "2026-11-25",
-      "category": "Energie",
-      "teaser": "Energie: „Haushaltsausschuss verankert Stromsteuersenkung – Versorger sollen Entlastung weitergeben müssen“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/stromsteuer-haushaltsausschuss-weitergabepflicht/",
-      "sourceFile": "2026-11-25-stromsteuer-haushaltsausschuss-weitergabepflicht.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Photovoltaik-Zubau steigt im Oktober auf geschätzte 1,8 Gigawatt",
-      "slug": "pv-zubau-oktober-2026",
-      "date": "2026-11-18",
-      "updated": "2026-11-18",
-      "category": "Energie",
-      "teaser": "Energie: „Photovoltaik-Zubau steigt im Oktober auf geschätzte 1,8 Gigawatt“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/pv-zubau-oktober-2026/",
-      "sourceFile": "2026-11-18-pv-zubau-oktober-2026.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/baugb-novelle-koalitionseinigung-vorrang-wohnungsbau/",
+      "sourceFile": "2026-12-04-baugb-novelle-koalitionseinigung-vorrang-wohnungsbau.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -439,19 +452,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/hessen-mietpreisbremse-landgericht-unwirksam/",
       "sourceFile": "2026-11-10-hessen-mietpreisbremse-landgericht-unwirksam.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Bundestag verlängert E-Auto-Sonderrechte bis 2035",
-      "slug": "bundestag-elektromobilitaetsgesetz-sonderrechte-2035",
-      "date": "2026-11-05",
-      "updated": "2026-11-05",
-      "category": "Regulierung",
-      "teaser": "Regulierung: „Bundestag verlängert E-Auto-Sonderrechte bis 2035“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundestag-elektromobilitaetsgesetz-sonderrechte-2035/",
-      "sourceFile": "2026-11-05-bundestag-elektromobilitaetsgesetz-2035.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     }

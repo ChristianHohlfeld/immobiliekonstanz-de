@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:13:27.204Z",
+  "generatedAt": "2026-12-06T04:13:35.457Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -22,21 +22,21 @@
     "Wohnungswirtschaft": 62,
     "Makler": 43,
     "Regulierung": 30,
-    "Energie": 78
+    "Energie": 79
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 75,
+      "KI": 77,
       "Prozesse": 36
     },
-    "excludedCategoryTotal": 129,
+    "excludedCategoryTotal": 131,
     "softSpainNotMakler": 1,
     "softPureTechAi": 29,
-    "softFinanzenNotImmo": 73,
-    "softTotal": 103
+    "softFinanzenNotImmo": 76,
+    "softTotal": 106
   },
-  "totalMatching": 213,
+  "totalMatching": 214,
   "limitPerCategory": 8,
   "articles": [
     {
@@ -248,6 +248,19 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "EU-Netzpaket politisch geeint: Engpasserlöse für Grenzleitungen, Ausnahmen für kleine Wohnnetze",
+      "slug": "eu-netzpaket-ten-e-einigung-kundenanlage",
+      "date": "2026-12-05",
+      "updated": "2026-12-05",
+      "category": "Energie",
+      "teaser": "Energie: „EU-Netzpaket politisch geeint: Engpasserlöse für Grenzleitungen, Ausnahmen für kleine Wohnnetze“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-netzpaket-ten-e-einigung-kundenanlage/",
+      "sourceFile": "2026-12-05-eu-netzpaket-ten-e-einigung-kundenanlage.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "EEG-Reform: Bundestag stimmt kommende Woche nicht ab – Förderlücke ab Januar rückt näher",
       "slug": "eeg-reform-verabschiedung-vertagt-foerderluecke",
       "date": "2026-12-04",
@@ -335,19 +348,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/monitoringbericht-2026-energiemaerkte/",
       "sourceFile": "2026-11-26-monitoringbericht-2026-energiemaerkte.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Vattenfall erhöht Berliner Grundversorgungstarif ab Februar 2027 auf 42,44 Cent je Kilowattstunde",
-      "slug": "vattenfall-berlin-grundversorgung-strompreis-2027",
-      "date": "2026-11-26",
-      "updated": "2026-11-26",
-      "category": "Energie",
-      "teaser": "Energie: „Vattenfall erhöht Berliner Grundversorgungstarif ab Februar 2027 auf 42,44 Cent je Kilowattstunde“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/vattenfall-berlin-grundversorgung-strompreis-2027/",
-      "sourceFile": "2026-11-26-vattenfall-berlin-grundversorgung-strompreis-2027.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },

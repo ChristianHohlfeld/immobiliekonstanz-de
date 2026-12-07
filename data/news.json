@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T04:13:35.457Z",
+  "generatedAt": "2026-12-07T04:16:07.955Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -20,25 +20,38 @@
   },
   "countsMatchingBeforeLimit": {
     "Wohnungswirtschaft": 62,
-    "Makler": 43,
+    "Makler": 44,
     "Regulierung": 30,
     "Energie": 79
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 77,
-      "Prozesse": 36
+      "KI": 78,
+      "Prozesse": 37
     },
-    "excludedCategoryTotal": 131,
+    "excludedCategoryTotal": 133,
     "softSpainNotMakler": 1,
     "softPureTechAi": 29,
     "softFinanzenNotImmo": 76,
     "softTotal": 106
   },
-  "totalMatching": 214,
+  "totalMatching": 215,
   "limitPerCategory": 8,
   "articles": [
+    {
+      "title": "Prognosen für 2027: Bauzinsen bleiben um 4 Prozent, Preise bewegen sich kaum",
+      "slug": "bauzinsen-immobilienpreise-prognose-2027",
+      "date": "2026-12-06",
+      "updated": "2026-12-06",
+      "category": "Makler",
+      "teaser": "Makler: „Prognosen für 2027: Bauzinsen bleiben um 4 Prozent, Preise bewegen sich kaum“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bauzinsen-immobilienpreise-prognose-2027/",
+      "sourceFile": "2026-12-06-bauzinsen-immobilienpreise-prognose-2027.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
     {
       "title": "Grunderwerbsteuer: Finanzministerium will Share Deals über Erwerbergruppen ab Juli 2027 erfassen",
       "slug": "grunderwerbsteuer-share-deals-referentenentwurf",
@@ -127,19 +140,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/greix-kaufpreisindex-q3-wohnungspreise-minus/",
       "sourceFile": "2026-11-05-greix-kaufpreisindex-q3-wohnungspreise-minus.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Scout24: Maklergeschäft wächst um 23,3 Prozent – Proppi startet in Propstack",
-      "slug": "scout24-proppi-maklergeschaeft-q3-2026",
-      "date": "2026-11-04",
-      "updated": "2026-11-04",
-      "category": "Makler",
-      "teaser": "Makler: „Scout24: Maklergeschäft wächst um 23,3 Prozent – Proppi startet in Propstack“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/scout24-proppi-maklergeschaeft-q3-2026/",
-      "sourceFile": "2026-11-04-scout24-proppi-maklergeschaeft-q3.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },

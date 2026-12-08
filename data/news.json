@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:16:07.955Z",
+  "generatedAt": "2026-12-08T04:13:46.966Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -20,25 +20,38 @@
   },
   "countsMatchingBeforeLimit": {
     "Wohnungswirtschaft": 62,
-    "Makler": 44,
-    "Regulierung": 30,
-    "Energie": 79
+    "Makler": 45,
+    "Regulierung": 31,
+    "Energie": 80
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 78,
-      "Prozesse": 37
+      "KI": 79,
+      "Prozesse": 38
     },
-    "excludedCategoryTotal": 133,
+    "excludedCategoryTotal": 135,
     "softSpainNotMakler": 1,
     "softPureTechAi": 29,
-    "softFinanzenNotImmo": 76,
-    "softTotal": 106
+    "softFinanzenNotImmo": 77,
+    "softTotal": 107
   },
-  "totalMatching": 215,
+  "totalMatching": 218,
   "limitPerCategory": 8,
   "articles": [
+    {
+      "title": "IVD Süd: Münchner Grundstückspreise fallen im Halbjahr um 5,6 Prozent, Mieten steigen weiter leicht",
+      "slug": "ivd-sued-muenchen-stuttgart-preise-herbst-2026",
+      "date": "2026-12-07",
+      "updated": "2026-12-07",
+      "category": "Makler",
+      "teaser": "Makler: „IVD Süd: Münchner Grundstückspreise fallen im Halbjahr um 5,6 Prozent, Mieten steigen weiter leicht“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/ivd-sued-muenchen-stuttgart-preise-herbst-2026/",
+      "sourceFile": "2026-12-07-ivd-sued-muenchen-stuttgart-preise-herbst-2026.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
     {
       "title": "Prognosen für 2027: Bauzinsen bleiben um 4 Prozent, Preise bewegen sich kaum",
       "slug": "bauzinsen-immobilienpreise-prognose-2027",
@@ -127,19 +140,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/immowelt-heizungsart-angebotspreise/",
       "sourceFile": "2026-11-06-immowelt-heizungsart-angebotspreise.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "GREIX: Wohnungspreise fallen erstmals seit mehr als zwei Jahren",
-      "slug": "greix-kaufpreisindex-q3-wohnungspreise-minus",
-      "date": "2026-11-05",
-      "updated": "2026-11-05",
-      "category": "Makler",
-      "teaser": "Makler: „GREIX: Wohnungspreise fallen erstmals seit mehr als zwei Jahren“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/greix-kaufpreisindex-q3-wohnungspreise-minus/",
-      "sourceFile": "2026-11-05-greix-kaufpreisindex-q3-wohnungspreise-minus.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -248,6 +248,19 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "EU-Kommission will festes 90-Prozent-Füllziel für Gasspeicher nach 2027 auslaufen lassen",
+      "slug": "eu-kommission-gasspeicher-fuellziel-ende-2027",
+      "date": "2026-12-07",
+      "updated": "2026-12-07",
+      "category": "Energie",
+      "teaser": "Energie: „EU-Kommission will festes 90-Prozent-Füllziel für Gasspeicher nach 2027 auslaufen lassen“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-kommission-gasspeicher-fuellziel-ende-2027/",
+      "sourceFile": "2026-12-07-eu-kommission-gasspeicher-fuellziel-ende-2027.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "EU-Netzpaket politisch geeint: Engpasserlöse für Grenzleitungen, Ausnahmen für kleine Wohnnetze",
       "slug": "eu-netzpaket-ten-e-einigung-kundenanlage",
       "date": "2026-12-05",
@@ -339,15 +352,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Monitoringbericht 2026: Haushaltsstrom im Schnitt bei 37,96 Cent, Behörden erwarten wieder steigende Neukundenpreise",
-      "slug": "monitoringbericht-2026-energiemaerkte",
-      "date": "2026-11-26",
-      "updated": "2026-11-26",
-      "category": "Energie",
-      "teaser": "Energie: „Monitoringbericht 2026: Haushaltsstrom im Schnitt bei 37,96 Cent, Behörden erwarten wieder steigende Neuk…“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Neue EU-Fusionsleitlinien: Brüssel berücksichtigt ab 2027 Größe, Innovation und Resilienz",
+      "slug": "eu-fusionsleitlinien-2027-skalierung-innovation",
+      "date": "2026-12-07",
+      "updated": "2026-12-07",
+      "category": "Regulierung",
+      "teaser": "Regulierung: „Neue EU-Fusionsleitlinien: Brüssel berücksichtigt ab 2027 Größe, Innovation und Resilienz“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/monitoringbericht-2026-energiemaerkte/",
-      "sourceFile": "2026-11-26-monitoringbericht-2026-energiemaerkte.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-fusionsleitlinien-2027-skalierung-innovation/",
+      "sourceFile": "2026-12-07-eu-fusionsleitlinien-2027-skalierung-innovation.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -439,19 +452,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/baden-wuerttemberg-mietpreisbremse-2029/",
       "sourceFile": "2026-11-12-baden-wuerttemberg-mietpreisbremse-2029.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Landgericht Frankfurt hält hessische Mietpreisbremse für 2025/26 für unwirksam",
-      "slug": "hessen-mietpreisbremse-landgericht-unwirksam",
-      "date": "2026-11-10",
-      "updated": "2026-11-10",
-      "category": "Regulierung",
-      "teaser": "Regulierung: „Landgericht Frankfurt hält hessische Mietpreisbremse für 2025/26 für unwirksam“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/hessen-mietpreisbremse-landgericht-unwirksam/",
-      "sourceFile": "2026-11-10-hessen-mietpreisbremse-landgericht-unwirksam.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     }

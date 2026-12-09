@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:13:46.966Z",
+  "generatedAt": "2026-12-09T04:17:21.812Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -19,24 +19,24 @@
     "Finanzen": 0
   },
   "countsMatchingBeforeLimit": {
-    "Wohnungswirtschaft": 62,
+    "Wohnungswirtschaft": 63,
     "Makler": 45,
     "Regulierung": 31,
-    "Energie": 80
+    "Energie": 82
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 79,
-      "Prozesse": 38
+      "KI": 80,
+      "Prozesse": 40
     },
-    "excludedCategoryTotal": 135,
+    "excludedCategoryTotal": 138,
     "softSpainNotMakler": 1,
     "softPureTechAi": 29,
-    "softFinanzenNotImmo": 77,
-    "softTotal": 107
+    "softFinanzenNotImmo": 80,
+    "softTotal": 110
   },
-  "totalMatching": 218,
+  "totalMatching": 221,
   "limitPerCategory": 8,
   "articles": [
     {
@@ -144,6 +144,19 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "Baugewerbe: ZDB erwartet 2026 nur 195.000 fertige Wohnungen – Prognose 2027 real plus 0,5 Prozent",
+      "slug": "zdb-bauprognose-2027-wohnungsbau-195000-fertigstellungen",
+      "date": "2026-12-08",
+      "updated": "2026-12-08",
+      "category": "Wohnungswirtschaft",
+      "teaser": "Wohnungswirtschaft: „Baugewerbe: ZDB erwartet 2026 nur 195.000 fertige Wohnungen – Prognose 2027 real plus 0,5 Proz…“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/zdb-bauprognose-2027-wohnungsbau-195000-fertigstellungen/",
+      "sourceFile": "2026-12-08-zdb-bauprognose-2027-wohnungsbau-195000-fertigstellungen.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "Evonik verkauft letzte Vivawest-Anteile für 460 Millionen Euro – IG BCE stockt auf",
       "slug": "evonik-verkauft-vivawest-restanteile",
       "date": "2026-12-04",
@@ -235,15 +248,28 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Techem: 29 Prozent privater Vermieter haben Fernablesung noch nicht begonnen",
-      "slug": "techem-fernablesbare-messtechnik-frist",
-      "date": "2026-11-13",
-      "updated": "2026-11-13",
-      "category": "Wohnungswirtschaft",
-      "teaser": "Wohnungswirtschaft: „Techem: 29 Prozent privater Vermieter haben Fernablesung noch nicht begonnen“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "EEG-Novelle und Netzpaket: Unionsfraktion stimmt nachverhandeltem Kompromiss zu – Bundestag soll noch diese Woche entscheiden",
+      "slug": "eeg-netzpaket-unionsfraktion-stimmt-zu-bundestag-donnerstag",
+      "date": "2026-12-08",
+      "updated": "2026-12-08",
+      "category": "Energie",
+      "teaser": "Energie: „EEG-Novelle und Netzpaket: Unionsfraktion stimmt nachverhandeltem Kompromiss zu – Bundestag soll noch die…“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/techem-fernablesbare-messtechnik-frist/",
-      "sourceFile": "2026-11-13-techem-fernablesbare-messtechnik-frist.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eeg-netzpaket-unionsfraktion-stimmt-zu-bundestag-donnerstag/",
+      "sourceFile": "2026-12-08-eeg-netzpaket-unionsfraktion-stimmt-zu-bundestag-donnerstag.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
+      "title": "Wind an Land: Zuschlagswert sinkt in der November-Runde auf 4,48 Cent je Kilowattstunde",
+      "slug": "wind-an-land-november-ausschreibung-448-cent",
+      "date": "2026-12-08",
+      "updated": "2026-12-08",
+      "category": "Energie",
+      "teaser": "Energie: „Wind an Land: Zuschlagswert sinkt in der November-Runde auf 4,48 Cent je Kilowattstunde“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/wind-an-land-november-ausschreibung-448-cent/",
+      "sourceFile": "2026-12-08-wind-an-land-november-ausschreibung-448-cent.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -322,32 +348,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/eeg-netzpaket-koalitionseinigung/",
       "sourceFile": "2026-12-03-eeg-netzpaket-koalitionseinigung.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Börsenstrom im November 2026 so teuer wie seit Ende 2022 nicht: Monatsmittel bei 23,72 Cent je Kilowattstunde",
-      "slug": "boersenstrompreis-november-2026",
-      "date": "2026-12-02",
-      "updated": "2026-12-02",
-      "category": "Energie",
-      "teaser": "Energie: „Börsenstrom im November 2026 so teuer wie seit Ende 2022 nicht: Monatsmittel bei 23,72 Cent je Kilowattst…“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/boersenstrompreis-november-2026/",
-      "sourceFile": "2026-12-02-boersenstrompreis-november-2026.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Gasspeicher zu Dezemberbeginn bei 52 Prozent – Bundesnetzagentur und DIW sehen keine Mangellage",
-      "slug": "gasspeicher-dezember-2026-diw-bnetza",
-      "date": "2026-12-02",
-      "updated": "2026-12-02",
-      "category": "Energie",
-      "teaser": "Energie: „Gasspeicher zu Dezemberbeginn bei 52 Prozent – Bundesnetzagentur und DIW sehen keine Mangellage“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/gasspeicher-dezember-2026-diw-bnetza/",
-      "sourceFile": "2026-12-02-gasspeicher-dezember-2026-diw-bnetza.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },

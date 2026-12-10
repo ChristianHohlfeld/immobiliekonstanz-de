@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:17:21.812Z",
+  "generatedAt": "2026-12-10T04:17:23.291Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -19,24 +19,24 @@
     "Finanzen": 0
   },
   "countsMatchingBeforeLimit": {
-    "Wohnungswirtschaft": 63,
+    "Wohnungswirtschaft": 64,
     "Makler": 45,
-    "Regulierung": 31,
+    "Regulierung": 32,
     "Energie": 82
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 80,
-      "Prozesse": 40
+      "KI": 82,
+      "Prozesse": 41
     },
-    "excludedCategoryTotal": 138,
+    "excludedCategoryTotal": 141,
     "softSpainNotMakler": 1,
     "softPureTechAi": 29,
-    "softFinanzenNotImmo": 80,
-    "softTotal": 110
+    "softFinanzenNotImmo": 81,
+    "softTotal": 111
   },
-  "totalMatching": 221,
+  "totalMatching": 223,
   "limitPerCategory": 8,
   "articles": [
     {
@@ -144,6 +144,19 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "Bayern vergibt erstes Jahresbauprogramm: 1,15 Milliarden Euro für rund 6.300 geförderte Wohnungen 2027",
+      "slug": "bayern-jahresbauprogramm-2027-wohnraumfoerderung",
+      "date": "2026-12-09",
+      "updated": "2026-12-09",
+      "category": "Wohnungswirtschaft",
+      "teaser": "Wohnungswirtschaft: „Bayern vergibt erstes Jahresbauprogramm: 1,15 Milliarden Euro für rund 6.300 geförderte Wohnun…“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bayern-jahresbauprogramm-2027-wohnraumfoerderung/",
+      "sourceFile": "2026-12-09-bayern-jahresbauprogramm-2027-wohnraumfoerderung.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "Baugewerbe: ZDB erwartet 2026 nur 195.000 fertige Wohnungen – Prognose 2027 real plus 0,5 Prozent",
       "slug": "zdb-bauprognose-2027-wohnungsbau-195000-fertigstellungen",
       "date": "2026-12-08",
@@ -231,19 +244,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/heizoel-preise-energiearmut-destatis/",
       "sourceFile": "2026-11-20-heizoel-preise-energiearmut-destatis.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Baugenehmigungen fallen im September um 14,8 Prozent",
-      "slug": "baugenehmigungen-september-2026",
-      "date": "2026-11-18",
-      "updated": "2026-11-18",
-      "category": "Wohnungswirtschaft",
-      "teaser": "Wohnungswirtschaft: „Baugenehmigungen fallen im September um 14,8 Prozent“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/baugenehmigungen-september-2026/",
-      "sourceFile": "2026-11-18-baugenehmigungen-september-2026.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -352,6 +352,19 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "EU-Kommission legt Instrument gegen Lieferabhängigkeiten vor – Dauermagnete und Wechselrichter zuerst",
+      "slug": "eu-kommission-diversifyeu-magnete-wechselrichter",
+      "date": "2026-12-09",
+      "updated": "2026-12-09",
+      "category": "Regulierung",
+      "teaser": "Regulierung: „EU-Kommission legt Instrument gegen Lieferabhängigkeiten vor – Dauermagnete und Wechselrichter zuerst“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-kommission-diversifyeu-magnete-wechselrichter/",
+      "sourceFile": "2026-12-09-eu-kommission-diversifyeu-magnete-wechselrichter.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "Neue EU-Fusionsleitlinien: Brüssel berücksichtigt ab 2027 Größe, Innovation und Resilienz",
       "slug": "eu-fusionsleitlinien-2027-skalierung-innovation",
       "date": "2026-12-07",
@@ -439,19 +452,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/jahressteuergesetz-2026-immobilien/",
       "sourceFile": "2026-11-13-jahressteuergesetz-2026-immobilien.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Baden-Württemberg verlängert Mietpreisbremse bis 2029 und nimmt Konstanz wieder auf",
-      "slug": "baden-wuerttemberg-mietpreisbremse-2029",
-      "date": "2026-11-12",
-      "updated": "2026-11-12",
-      "category": "Regulierung",
-      "teaser": "Regulierung: „Baden-Württemberg verlängert Mietpreisbremse bis 2029 und nimmt Konstanz wieder auf“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/baden-wuerttemberg-mietpreisbremse-2029/",
-      "sourceFile": "2026-11-12-baden-wuerttemberg-mietpreisbremse-2029.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     }

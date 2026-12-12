@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:17:28.879Z",
+  "generatedAt": "2026-12-12T04:15:58.675Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -19,24 +19,24 @@
     "Finanzen": 0
   },
   "countsMatchingBeforeLimit": {
-    "Wohnungswirtschaft": 64,
+    "Wohnungswirtschaft": 65,
     "Makler": 45,
-    "Regulierung": 32,
-    "Energie": 82
+    "Regulierung": 33,
+    "Energie": 83
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 82,
+      "KI": 83,
       "Prozesse": 41
     },
-    "excludedCategoryTotal": 141,
+    "excludedCategoryTotal": 142,
     "softSpainNotMakler": 1,
     "softPureTechAi": 29,
-    "softFinanzenNotImmo": 81,
-    "softTotal": 111
+    "softFinanzenNotImmo": 82,
+    "softTotal": 112
   },
-  "totalMatching": 223,
+  "totalMatching": 226,
   "limitPerCategory": 8,
   "articles": [
     {
@@ -144,6 +144,19 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "Bundestag beschließt BauGB-Novelle: Wohnungsbau wird überragendes öffentliches Interesse",
+      "slug": "bundestag-beschliesst-baugb-novelle-vorrang-wohnungsbau",
+      "date": "2026-12-11",
+      "updated": "2026-12-11",
+      "category": "Wohnungswirtschaft",
+      "teaser": "Wohnungswirtschaft: „Bundestag beschließt BauGB-Novelle: Wohnungsbau wird überragendes öffentliches Interesse“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundestag-beschliesst-baugb-novelle-vorrang-wohnungsbau/",
+      "sourceFile": "2026-12-11-bundestag-beschliesst-baugb-novelle-vorrang-wohnungsbau.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "Bayern vergibt erstes Jahresbauprogramm: 1,15 Milliarden Euro für rund 6.300 geförderte Wohnungen 2027",
       "slug": "bayern-jahresbauprogramm-2027-wohnraumfoerderung",
       "date": "2026-12-09",
@@ -235,15 +248,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Heizöl 84,5 Prozent teurer – 4,7 Millionen Menschen heizen aus Geldmangel zu wenig",
-      "slug": "heizoel-preise-energiearmut-destatis",
-      "date": "2026-11-20",
-      "updated": "2026-11-20",
-      "category": "Wohnungswirtschaft",
-      "teaser": "Wohnungswirtschaft: „Heizöl 84,5 Prozent teurer – 4,7 Millionen Menschen heizen aus Geldmangel zu wenig“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Bundestag beschließt EEG-Novelle und Netzpaket – Redispatch-Vorbehalt gestrichen",
+      "slug": "bundestag-beschliesst-eeg-novelle-netzpaket",
+      "date": "2026-12-11",
+      "updated": "2026-12-11",
+      "category": "Energie",
+      "teaser": "Energie: „Bundestag beschließt EEG-Novelle und Netzpaket – Redispatch-Vorbehalt gestrichen“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/heizoel-preise-energiearmut-destatis/",
-      "sourceFile": "2026-11-20-heizoel-preise-energiearmut-destatis.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundestag-beschliesst-eeg-novelle-netzpaket/",
+      "sourceFile": "2026-12-11-bundestag-beschliesst-eeg-novelle-netzpaket.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -339,15 +352,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "EEG-Novelle und Netzpaket: Koalition behält Einspeisevergütung für kleine Dachanlagen und ersetzt Redispatch-Vorbehalt",
-      "slug": "eeg-netzpaket-koalitionseinigung",
-      "date": "2026-12-03",
-      "updated": "2026-12-03",
-      "category": "Energie",
-      "teaser": "Energie: „EEG-Novelle und Netzpaket: Koalition behält Einspeisevergütung für kleine Dachanlagen und ersetzt Redispa…“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Bundestag beschließt Wohngeldreform: Nullrunde 2027, neue Vermögensgrenze, höherer Mindestbetrag",
+      "slug": "bundestag-wohngeldreform-2027-nullrunde",
+      "date": "2026-12-11",
+      "updated": "2026-12-11",
+      "category": "Regulierung",
+      "teaser": "Regulierung: „Bundestag beschließt Wohngeldreform: Nullrunde 2027, neue Vermögensgrenze, höherer Mindestbetrag“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eeg-netzpaket-koalitionseinigung/",
-      "sourceFile": "2026-12-03-eeg-netzpaket-koalitionseinigung.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundestag-wohngeldreform-2027-nullrunde/",
+      "sourceFile": "2026-12-11-bundestag-wohngeldreform-2027-nullrunde.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -439,19 +452,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/fruehstartrente-bundesrat-zustimmung/",
       "sourceFile": "2026-11-25-fruehstartrente-bundesrat-zustimmung.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Bundestag beschließt neue Steuerregeln für Immobilienverkäufe",
-      "slug": "jahressteuergesetz-2026-immobilien",
-      "date": "2026-11-13",
-      "updated": "2026-11-13",
-      "category": "Regulierung",
-      "teaser": "Regulierung: „Bundestag beschließt neue Steuerregeln für Immobilienverkäufe“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/jahressteuergesetz-2026-immobilien/",
-      "sourceFile": "2026-11-13-jahressteuergesetz-2026-immobilien.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     }

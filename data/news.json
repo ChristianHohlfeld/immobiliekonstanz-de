@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T04:15:58.675Z",
+  "generatedAt": "2026-12-13T04:16:41.179Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -19,24 +19,24 @@
     "Finanzen": 0
   },
   "countsMatchingBeforeLimit": {
-    "Wohnungswirtschaft": 65,
+    "Wohnungswirtschaft": 67,
     "Makler": 45,
-    "Regulierung": 33,
-    "Energie": 83
+    "Regulierung": 34,
+    "Energie": 84
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 83,
-      "Prozesse": 41
+      "KI": 85,
+      "Prozesse": 43
     },
-    "excludedCategoryTotal": 142,
+    "excludedCategoryTotal": 146,
     "softSpainNotMakler": 1,
     "softPureTechAi": 29,
-    "softFinanzenNotImmo": 82,
-    "softTotal": 112
+    "softFinanzenNotImmo": 83,
+    "softTotal": 113
   },
-  "totalMatching": 226,
+  "totalMatching": 230,
   "limitPerCategory": 8,
   "articles": [
     {
@@ -144,6 +144,32 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "Bundesfinanzhof billigt Grundsteuer-Flächenmodelle in Hessen und Hamburg",
+      "slug": "bfh-grundsteuer-hessen-hamburg-flaechenmodelle-verfassungsgemaess",
+      "date": "2026-12-12",
+      "updated": "2026-12-12",
+      "category": "Wohnungswirtschaft",
+      "teaser": "Wohnungswirtschaft: „Bundesfinanzhof billigt Grundsteuer-Flächenmodelle in Hessen und Hamburg“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bfh-grundsteuer-hessen-hamburg-flaechenmodelle-verfassungsgemaess/",
+      "sourceFile": "2026-12-12-bfh-grundsteuer-hessen-hamburg-flaechenmodelle-verfassungsgemaess.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
+      "title": "Wohnungslosenbericht 2026: Rund 520.000 Menschen ohne eigene Wohnung – leichter Rückgang",
+      "slug": "wohnungslosenbericht-2026-520000-wohnungslose",
+      "date": "2026-12-12",
+      "updated": "2026-12-12",
+      "category": "Wohnungswirtschaft",
+      "teaser": "Wohnungswirtschaft: „Wohnungslosenbericht 2026: Rund 520.000 Menschen ohne eigene Wohnung – leichter Rückgang“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/wohnungslosenbericht-2026-520000-wohnungslose/",
+      "sourceFile": "2026-12-12-wohnungslosenbericht-2026-520000-wohnungslose.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "Bundestag beschließt BauGB-Novelle: Wohnungsbau wird überragendes öffentliches Interesse",
       "slug": "bundestag-beschliesst-baugb-novelle-vorrang-wohnungsbau",
       "date": "2026-12-11",
@@ -222,28 +248,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Bauaufträge brechen im September um 16,1 Prozent ein – Hochbau auch im Vorjahresvergleich im Minus",
-      "slug": "bauauftragseingang-september-2026",
-      "date": "2026-11-26",
-      "updated": "2026-11-26",
-      "category": "Wohnungswirtschaft",
-      "teaser": "Wohnungswirtschaft: „Bauaufträge brechen im September um 16,1 Prozent ein – Hochbau auch im Vorjahresvergleich im M…“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "254.624 Stromsperren 2025: Bundesregierung legt Länderzahlen und Sperrdauer vor",
+      "slug": "stromsperren-2025-254624-haushalte-bundesregierung",
+      "date": "2026-12-12",
+      "updated": "2026-12-12",
+      "category": "Energie",
+      "teaser": "Energie: „254.624 Stromsperren 2025: Bundesregierung legt Länderzahlen und Sperrdauer vor“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bauauftragseingang-september-2026/",
-      "sourceFile": "2026-11-26-bauauftragseingang-september-2026.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Vonovia und Freistaat Bayern vereinbaren Investitionen bis 2031 – bis zu 3.800 Neubauwohnungen geplant",
-      "slug": "vonovia-bayern-absichtserklaerung-2031",
-      "date": "2026-11-26",
-      "updated": "2026-11-26",
-      "category": "Wohnungswirtschaft",
-      "teaser": "Wohnungswirtschaft: „Vonovia und Freistaat Bayern vereinbaren Investitionen bis 2031 – bis zu 3.800 Neubauwohnungen…“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/vonovia-bayern-absichtserklaerung-2031/",
-      "sourceFile": "2026-11-26-vonovia-bayern-absichtserklaerung-2031.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/stromsperren-2025-254624-haushalte-bundesregierung/",
+      "sourceFile": "2026-12-12-stromsperren-2025-254624-haushalte-bundesregierung.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -339,15 +352,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Ultranet: Erste Nord-Süd-Gleichstromleitung nimmt den Betrieb auf",
-      "slug": "ultranet-erster-gleichstromfluss",
-      "date": "2026-12-04",
-      "updated": "2026-12-04",
-      "category": "Energie",
-      "teaser": "Energie: „Ultranet: Erste Nord-Süd-Gleichstromleitung nimmt den Betrieb auf“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Digitaler Euro: Rat und EU-Parlament einigen sich auf Rechtsrahmen und Bargeld-Annahmepflicht",
+      "slug": "eu-einigung-digitaler-euro-bargeld-annahmepflicht",
+      "date": "2026-12-12",
+      "updated": "2026-12-12",
+      "category": "Regulierung",
+      "teaser": "Regulierung: „Digitaler Euro: Rat und EU-Parlament einigen sich auf Rechtsrahmen und Bargeld-Annahmepflicht“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/ultranet-erster-gleichstromfluss/",
-      "sourceFile": "2026-12-04-ultranet-erster-gleichstromfluss.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-einigung-digitaler-euro-bargeld-annahmepflicht/",
+      "sourceFile": "2026-12-12-eu-einigung-digitaler-euro-bargeld-annahmepflicht.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -439,19 +452,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-quantum-act-sovereign-tech-equity-fund/",
       "sourceFile": "2026-11-27-eu-quantum-act-sovereign-tech-equity-fund.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Bundesrat billigt Frühstartrente: Zehn Euro im Monat je Kind ab Januar 2027",
-      "slug": "fruehstartrente-bundesrat-zustimmung",
-      "date": "2026-11-25",
-      "updated": "2026-11-25",
-      "category": "Regulierung",
-      "teaser": "Regulierung: „Bundesrat billigt Frühstartrente: Zehn Euro im Monat je Kind ab Januar 2027“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/fruehstartrente-bundesrat-zustimmung/",
-      "sourceFile": "2026-11-25-fruehstartrente-bundesrat-zustimmung.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     }

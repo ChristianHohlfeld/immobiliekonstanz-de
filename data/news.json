@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:16:41.179Z",
+  "generatedAt": "2026-12-14T04:18:59.038Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -20,25 +20,38 @@
   },
   "countsMatchingBeforeLimit": {
     "Wohnungswirtschaft": 67,
-    "Makler": 45,
+    "Makler": 46,
     "Regulierung": 34,
-    "Energie": 84
+    "Energie": 86
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 85,
+      "KI": 87,
       "Prozesse": 43
     },
-    "excludedCategoryTotal": 146,
+    "excludedCategoryTotal": 148,
     "softSpainNotMakler": 1,
     "softPureTechAi": 29,
-    "softFinanzenNotImmo": 83,
-    "softTotal": 113
+    "softFinanzenNotImmo": 84,
+    "softTotal": 114
   },
-  "totalMatching": 230,
+  "totalMatching": 233,
   "limitPerCategory": 8,
   "articles": [
+    {
+      "title": "Vonovia lässt das deutsche Buwog-Bauträgergeschäft auslaufen – keine neuen Eigentumswohnungsprojekte mehr",
+      "slug": "vonovia-buwog-bautraegergeschaeft-deutschland-auslaufen",
+      "date": "2026-12-13",
+      "updated": "2026-12-13",
+      "category": "Makler",
+      "teaser": "Makler: „Vonovia lässt das deutsche Buwog-Bauträgergeschäft auslaufen – keine neuen Eigentumswohnungsprojekte mehr“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/vonovia-buwog-bautraegergeschaeft-deutschland-auslaufen/",
+      "sourceFile": "2026-12-13-vonovia-buwog-bautraegergeschaeft-deutschland-auslaufen.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
     {
       "title": "IVD Süd: Münchner Grundstückspreise fallen im Halbjahr um 5,6 Prozent, Mieten steigen weiter leicht",
       "slug": "ivd-sued-muenchen-stuttgart-preise-herbst-2026",
@@ -127,19 +140,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/ivd-bayern-immobilienumsatz-q3-2026/",
       "sourceFile": "2026-11-07-ivd-bayern-immobilienumsatz-q3-2026.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Immowelt: Wärmepumpen-Objekte werden 13,6 Prozent teurer angeboten",
-      "slug": "immowelt-heizungsart-angebotspreise",
-      "date": "2026-11-06",
-      "updated": "2026-11-06",
-      "category": "Makler",
-      "teaser": "Makler: „Immowelt: Wärmepumpen-Objekte werden 13,6 Prozent teurer angeboten“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/immowelt-heizungsart-angebotspreise/",
-      "sourceFile": "2026-11-06-immowelt-heizungsart-angebotspreise.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -248,6 +248,32 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "Bundesnetzagentur bestätigt Netzentwicklungsplan Strom: 2.850 Kilometer neue Leitungen, nur zwei neue HGÜ-Trassen",
+      "slug": "bundesnetzagentur-bestaetigt-netzentwicklungsplan-strom-2037-2045",
+      "date": "2026-12-13",
+      "updated": "2026-12-13",
+      "category": "Energie",
+      "teaser": "Energie: „Bundesnetzagentur bestätigt Netzentwicklungsplan Strom: 2.850 Kilometer neue Leitungen, nur zwei neue HGÜ…“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundesnetzagentur-bestaetigt-netzentwicklungsplan-strom-2037-2045/",
+      "sourceFile": "2026-12-13-bundesnetzagentur-bestaetigt-netzentwicklungsplan-strom-2037-2045.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
+      "title": "Bundestag beschließt Gas-Binnenmarktpaket: Netzbetreiber dürfen Gasanschlüsse mit sieben Jahren Vorlauf trennen",
+      "slug": "bundestag-gasnetz-anschlusstrennung-sieben-jahre-vorlauf",
+      "date": "2026-12-13",
+      "updated": "2026-12-13",
+      "category": "Energie",
+      "teaser": "Energie: „Bundestag beschließt Gas-Binnenmarktpaket: Netzbetreiber dürfen Gasanschlüsse mit sieben Jahren Vorlauf t…“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundestag-gasnetz-anschlusstrennung-sieben-jahre-vorlauf/",
+      "sourceFile": "2026-12-13-bundestag-gasnetz-anschlusstrennung-sieben-jahre-vorlauf.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "254.624 Stromsperren 2025: Bundesregierung legt Länderzahlen und Sperrdauer vor",
       "slug": "stromsperren-2025-254624-haushalte-bundesregierung",
       "date": "2026-12-12",
@@ -322,32 +348,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-netzpaket-ten-e-einigung-kundenanlage/",
       "sourceFile": "2026-12-05-eu-netzpaket-ten-e-einigung-kundenanlage.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "EEG-Reform: Bundestag stimmt kommende Woche nicht ab – Förderlücke ab Januar rückt näher",
-      "slug": "eeg-reform-verabschiedung-vertagt-foerderluecke",
-      "date": "2026-12-04",
-      "updated": "2026-12-04",
-      "category": "Energie",
-      "teaser": "Energie: „EEG-Reform: Bundestag stimmt kommende Woche nicht ab – Förderlücke ab Januar rückt näher“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eeg-reform-verabschiedung-vertagt-foerderluecke/",
-      "sourceFile": "2026-12-04-eeg-reform-verabschiedung-vertagt-foerderluecke.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Dunkelflaute: Börsenstrompreis erreicht mit 994 Euro je Megawattstunde Rekordwert",
-      "slug": "strompreis-rekord-dunkelflaute-994-euro",
-      "date": "2026-12-04",
-      "updated": "2026-12-04",
-      "category": "Energie",
-      "teaser": "Energie: „Dunkelflaute: Börsenstrompreis erreicht mit 994 Euro je Megawattstunde Rekordwert“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/strompreis-rekord-dunkelflaute-994-euro/",
-      "sourceFile": "2026-12-04-strompreis-rekord-dunkelflaute-994-euro.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },

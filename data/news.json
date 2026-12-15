@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:18:59.038Z",
+  "generatedAt": "2026-12-15T04:17:08.478Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -19,26 +19,39 @@
     "Finanzen": 0
   },
   "countsMatchingBeforeLimit": {
-    "Wohnungswirtschaft": 67,
-    "Makler": 46,
+    "Wohnungswirtschaft": 68,
+    "Makler": 47,
     "Regulierung": 34,
-    "Energie": 86
+    "Energie": 88
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 87,
+      "KI": 88,
       "Prozesse": 43
     },
-    "excludedCategoryTotal": 148,
+    "excludedCategoryTotal": 149,
     "softSpainNotMakler": 1,
     "softPureTechAi": 29,
-    "softFinanzenNotImmo": 84,
-    "softTotal": 114
+    "softFinanzenNotImmo": 87,
+    "softTotal": 117
   },
-  "totalMatching": 233,
+  "totalMatching": 237,
   "limitPerCategory": 8,
   "articles": [
+    {
+      "title": "McMakler übernimmt binnen drei Tagen Homeday und den Finanzierungsvermittler Justhome",
+      "slug": "mcmakler-uebernimmt-homeday-und-justhome",
+      "date": "2026-12-14",
+      "updated": "2026-12-14",
+      "category": "Makler",
+      "teaser": "Makler: „McMakler übernimmt binnen drei Tagen Homeday und den Finanzierungsvermittler Justhome“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/mcmakler-uebernimmt-homeday-und-justhome/",
+      "sourceFile": "2026-12-14-mcmakler-uebernimmt-homeday-und-justhome.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
     {
       "title": "Vonovia lässt das deutsche Buwog-Bauträgergeschäft auslaufen – keine neuen Eigentumswohnungsprojekte mehr",
       "slug": "vonovia-buwog-bautraegergeschaeft-deutschland-auslaufen",
@@ -131,15 +144,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Immobilienumsatz in Bayern steigt nach neun Monaten um sechs Prozent",
-      "slug": "ivd-bayern-immobilienumsatz-q3-2026",
-      "date": "2026-11-07",
-      "updated": "2026-11-07",
-      "category": "Makler",
-      "teaser": "Makler: „Immobilienumsatz in Bayern steigt nach neun Monaten um sechs Prozent“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Mietrechtskommission übergibt rund 30 Empfehlungen an Justizministerin Hubig",
+      "slug": "mietrechtskommission-empfehlungen-hubig-mietwucher-30-prozent",
+      "date": "2026-12-14",
+      "updated": "2026-12-14",
+      "category": "Wohnungswirtschaft",
+      "teaser": "Wohnungswirtschaft: „Mietrechtskommission übergibt rund 30 Empfehlungen an Justizministerin Hubig“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/ivd-bayern-immobilienumsatz-q3-2026/",
-      "sourceFile": "2026-11-07-ivd-bayern-immobilienumsatz-q3-2026.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/mietrechtskommission-empfehlungen-hubig-mietwucher-30-prozent/",
+      "sourceFile": "2026-12-14-mietrechtskommission-empfehlungen-hubig-mietwucher-30-prozent.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -235,15 +248,28 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Gebäudetyp E: Kabinett beschließt einfacheres Bauen – Vermieter müssen auf Basisstandard hinweisen",
-      "slug": "gebaeudetyp-e-kabinettsbeschluss",
-      "date": "2026-12-02",
-      "updated": "2026-12-02",
-      "category": "Wohnungswirtschaft",
-      "teaser": "Wohnungswirtschaft: „Gebäudetyp E: Kabinett beschließt einfacheres Bauen – Vermieter müssen auf Basisstandard hinwe…“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "KWKG-Novelle: Branche warnt vor bis zu 76 Prozent weniger Förderung für kleine Anlagen",
+      "slug": "kwkg-novelle-referentenentwurf-kleine-kwk-foerderung-kritik",
+      "date": "2026-12-14",
+      "updated": "2026-12-14",
+      "category": "Energie",
+      "teaser": "Energie: „KWKG-Novelle: Branche warnt vor bis zu 76 Prozent weniger Förderung für kleine Anlagen“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/gebaeudetyp-e-kabinettsbeschluss/",
-      "sourceFile": "2026-12-02-gebaeudetyp-e-kabinettsbeschluss.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/kwkg-novelle-referentenentwurf-kleine-kwk-foerderung-kritik/",
+      "sourceFile": "2026-12-14-kwkg-novelle-referentenentwurf-kleine-kwk-foerderung-kritik.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
+      "title": "Offshore-Wind: Ausschreibung 2027 rückt auf den 1. August – Branche warnt vor Auftragslücke",
+      "slug": "offshore-wind-ausschreibung-2027-gebotstermin-august-verschoben",
+      "date": "2026-12-14",
+      "updated": "2026-12-14",
+      "category": "Energie",
+      "teaser": "Energie: „Offshore-Wind: Ausschreibung 2027 rückt auf den 1. August – Branche warnt vor Auftragslücke“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/offshore-wind-ausschreibung-2027-gebotstermin-august-verschoben/",
+      "sourceFile": "2026-12-14-offshore-wind-ausschreibung-2027-gebotstermin-august-verschoben.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -322,32 +348,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/wind-an-land-november-ausschreibung-448-cent/",
       "sourceFile": "2026-12-08-wind-an-land-november-ausschreibung-448-cent.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "EU-Kommission will festes 90-Prozent-Füllziel für Gasspeicher nach 2027 auslaufen lassen",
-      "slug": "eu-kommission-gasspeicher-fuellziel-ende-2027",
-      "date": "2026-12-07",
-      "updated": "2026-12-07",
-      "category": "Energie",
-      "teaser": "Energie: „EU-Kommission will festes 90-Prozent-Füllziel für Gasspeicher nach 2027 auslaufen lassen“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-kommission-gasspeicher-fuellziel-ende-2027/",
-      "sourceFile": "2026-12-07-eu-kommission-gasspeicher-fuellziel-ende-2027.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "EU-Netzpaket politisch geeint: Engpasserlöse für Grenzleitungen, Ausnahmen für kleine Wohnnetze",
-      "slug": "eu-netzpaket-ten-e-einigung-kundenanlage",
-      "date": "2026-12-05",
-      "updated": "2026-12-05",
-      "category": "Energie",
-      "teaser": "Energie: „EU-Netzpaket politisch geeint: Engpasserlöse für Grenzleitungen, Ausnahmen für kleine Wohnnetze“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-netzpaket-ten-e-einigung-kundenanlage/",
-      "sourceFile": "2026-12-05-eu-netzpaket-ten-e-einigung-kundenanlage.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },

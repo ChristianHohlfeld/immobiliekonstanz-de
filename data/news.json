@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:12:35.669Z",
+  "generatedAt": "2026-12-17T04:13:06.302Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -19,26 +19,39 @@
     "Finanzen": 0
   },
   "countsMatchingBeforeLimit": {
-    "Wohnungswirtschaft": 68,
-    "Makler": 47,
-    "Regulierung": 37,
-    "Energie": 93
+    "Wohnungswirtschaft": 70,
+    "Makler": 48,
+    "Regulierung": 38,
+    "Energie": 96
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 92,
-      "Prozesse": 45
+      "KI": 94,
+      "Prozesse": 46
     },
-    "excludedCategoryTotal": 155,
+    "excludedCategoryTotal": 158,
     "softSpainNotMakler": 1,
     "softPureTechAi": 30,
-    "softFinanzenNotImmo": 91,
-    "softTotal": 122
+    "softFinanzenNotImmo": 93,
+    "softTotal": 124
   },
-  "totalMatching": 245,
+  "totalMatching": 252,
   "limitPerCategory": 8,
   "articles": [
+    {
+      "title": "Häuser gehen im Schnitt 5,3 Prozent unter Angebotspreis weg – Preisindizes erfassen geplatzte Verhandlungen nicht",
+      "slug": "immobilien-preisnachlass-interhyp-angebotspreis-abschluss-indizes",
+      "date": "2026-12-16",
+      "updated": "2026-12-16",
+      "category": "Makler",
+      "teaser": "Makler: „Häuser gehen im Schnitt 5,3 Prozent unter Angebotspreis weg – Preisindizes erfassen geplatzte Verhandlunge…“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/immobilien-preisnachlass-interhyp-angebotspreis-abschluss-indizes/",
+      "sourceFile": "2026-12-16-immobilien-preisnachlass-interhyp-angebotspreis-abschluss-indizes.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
     {
       "title": "McMakler übernimmt binnen drei Tagen Homeday und den Finanzierungsvermittler Justhome",
       "slug": "mcmakler-uebernimmt-homeday-und-justhome",
@@ -131,15 +144,28 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Europace: Wohnungspreise fallen im Oktober um 0,87 Prozent",
-      "slug": "europace-wohnungspreise-oktober-2026",
-      "date": "2026-11-11",
-      "updated": "2026-11-11",
-      "category": "Makler",
-      "teaser": "Makler: „Europace: Wohnungspreise fallen im Oktober um 0,87 Prozent“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Dobrindt will Vergesellschaftung von Wohnungen per Bundesgesetz erschweren: Eckpunkte am Mittwoch im Kabinett",
+      "slug": "dobrindt-investitionsschutzgesetz-eckpunkte-vergesellschaftung-wohnungen-kabinett",
+      "date": "2026-12-16",
+      "updated": "2026-12-16",
+      "category": "Wohnungswirtschaft",
+      "teaser": "Wohnungswirtschaft: „Dobrindt will Vergesellschaftung von Wohnungen per Bundesgesetz erschweren: Eckpunkte am Mittw…“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/europace-wohnungspreise-oktober-2026/",
-      "sourceFile": "2026-11-11-europace-wohnungspreise-oktober-2026.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/dobrindt-investitionsschutzgesetz-eckpunkte-vergesellschaftung-wohnungen-kabinett/",
+      "sourceFile": "2026-12-16-dobrindt-investitionsschutzgesetz-eckpunkte-vergesellschaftung-wohnungen-kabinett.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
+      "title": "EU-Gebäuderichtlinie: Kommission schickt Deutschland und neun weiteren Staaten begründete Stellungnahme",
+      "slug": "eu-kommission-gebaeuderichtlinie-begruendete-stellungnahme-deutschland-zwei-monate",
+      "date": "2026-12-16",
+      "updated": "2026-12-16",
+      "category": "Wohnungswirtschaft",
+      "teaser": "Wohnungswirtschaft: „EU-Gebäuderichtlinie: Kommission schickt Deutschland und neun weiteren Staaten begründete Stel…“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-kommission-gebaeuderichtlinie-begruendete-stellungnahme-deutschland-zwei-monate/",
+      "sourceFile": "2026-12-16-eu-kommission-gebaeuderichtlinie-begruendete-stellungnahme-deutschland-zwei-monate.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -222,28 +248,41 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Evonik verkauft letzte Vivawest-Anteile für 460 Millionen Euro – IG BCE stockt auf",
-      "slug": "evonik-verkauft-vivawest-restanteile",
-      "date": "2026-12-04",
-      "updated": "2026-12-04",
-      "category": "Wohnungswirtschaft",
-      "teaser": "Wohnungswirtschaft: „Evonik verkauft letzte Vivawest-Anteile für 460 Millionen Euro – IG BCE stockt auf“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Energiewende-Bericht: Experten sehen Versorgungssicherheit auf Rot – neue Kraftwerke kommen erst ab Herbst 2031",
+      "slug": "expertenkommission-energiewende-monitoring-2026-versorgungssicherheit-rot",
+      "date": "2026-12-16",
+      "updated": "2026-12-16",
+      "category": "Energie",
+      "teaser": "Energie: „Energiewende-Bericht: Experten sehen Versorgungssicherheit auf Rot – neue Kraftwerke kommen erst ab Herbs…“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/evonik-verkauft-vivawest-restanteile/",
-      "sourceFile": "2026-12-04-evonik-verkauft-vivawest-restanteile.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/expertenkommission-energiewende-monitoring-2026-versorgungssicherheit-rot/",
+      "sourceFile": "2026-12-16-expertenkommission-energiewende-monitoring-2026-versorgungssicherheit-rot.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "EH55-Plus ist beendet: Fördertopf für energieeffiziente Neubauten leer, keine Fortsetzung 2027",
-      "slug": "eh55-plus-foerderstopp",
-      "date": "2026-12-03",
-      "updated": "2026-12-03",
-      "category": "Wohnungswirtschaft",
-      "teaser": "Wohnungswirtschaft: „EH55-Plus ist beendet: Fördertopf für energieeffiziente Neubauten leer, keine Fortsetzung 2027“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Kabinett beschließt KWKG-Novelle: Förderung für Kraft-Wärme-Kopplung bis 2033, Kleinanlagen fallen heraus",
+      "slug": "kabinett-kwkg-novelle-beschlossen-kraft-waerme-kopplung-2033",
+      "date": "2026-12-16",
+      "updated": "2026-12-16",
+      "category": "Energie",
+      "teaser": "Energie: „Kabinett beschließt KWKG-Novelle: Förderung für Kraft-Wärme-Kopplung bis 2033, Kleinanlagen fallen heraus“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eh55-plus-foerderstopp/",
-      "sourceFile": "2026-12-03-eh55-plus-foerderstopp.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/kabinett-kwkg-novelle-beschlossen-kraft-waerme-kopplung-2033/",
+      "sourceFile": "2026-12-16-kabinett-kwkg-novelle-beschlossen-kraft-waerme-kopplung-2033.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
+      "title": "Leere Gasspeicher: Wirtschaftsministerium will Lieferanten mit Sanktionen zum Einspeichern verpflichten",
+      "slug": "reiche-gaslieferanten-speicherpflicht-sanktionen-eu-energiesicherheitsverordnung",
+      "date": "2026-12-16",
+      "updated": "2026-12-16",
+      "category": "Energie",
+      "teaser": "Energie: „Leere Gasspeicher: Wirtschaftsministerium will Lieferanten mit Sanktionen zum Einspeichern verpflichten“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/reiche-gaslieferanten-speicherpflicht-sanktionen-eu-energiesicherheitsverordnung/",
+      "sourceFile": "2026-12-16-reiche-gaslieferanten-speicherpflicht-sanktionen-eu-energiesicherheitsverordnung.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -313,41 +352,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "KWKG-Novelle: Branche warnt vor bis zu 76 Prozent weniger Förderung für kleine Anlagen",
-      "slug": "kwkg-novelle-referentenentwurf-kleine-kwk-foerderung-kritik",
-      "date": "2026-12-14",
-      "updated": "2026-12-14",
-      "category": "Energie",
-      "teaser": "Energie: „KWKG-Novelle: Branche warnt vor bis zu 76 Prozent weniger Förderung für kleine Anlagen“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "EU-Parlament beschließt neue Zahlungsregeln: Banken und Online-Plattformen haften stärker bei Betrug",
+      "slug": "eu-parlament-psr-psd3-zahlungsbetrug-haftung-banken-plattformen",
+      "date": "2026-12-16",
+      "updated": "2026-12-16",
+      "category": "Regulierung",
+      "teaser": "Regulierung: „EU-Parlament beschließt neue Zahlungsregeln: Banken und Online-Plattformen haften stärker bei Betrug“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/kwkg-novelle-referentenentwurf-kleine-kwk-foerderung-kritik/",
-      "sourceFile": "2026-12-14-kwkg-novelle-referentenentwurf-kleine-kwk-foerderung-kritik.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Offshore-Wind: Ausschreibung 2027 rückt auf den 1. August – Branche warnt vor Auftragslücke",
-      "slug": "offshore-wind-ausschreibung-2027-gebotstermin-august-verschoben",
-      "date": "2026-12-14",
-      "updated": "2026-12-14",
-      "category": "Energie",
-      "teaser": "Energie: „Offshore-Wind: Ausschreibung 2027 rückt auf den 1. August – Branche warnt vor Auftragslücke“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/offshore-wind-ausschreibung-2027-gebotstermin-august-verschoben/",
-      "sourceFile": "2026-12-14-offshore-wind-ausschreibung-2027-gebotstermin-august-verschoben.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Bundesnetzagentur bestätigt Netzentwicklungsplan Strom: 2.850 Kilometer neue Leitungen, nur zwei neue HGÜ-Trassen",
-      "slug": "bundesnetzagentur-bestaetigt-netzentwicklungsplan-strom-2037-2045",
-      "date": "2026-12-13",
-      "updated": "2026-12-13",
-      "category": "Energie",
-      "teaser": "Energie: „Bundesnetzagentur bestätigt Netzentwicklungsplan Strom: 2.850 Kilometer neue Leitungen, nur zwei neue HGÜ…“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundesnetzagentur-bestaetigt-netzentwicklungsplan-strom-2037-2045/",
-      "sourceFile": "2026-12-13-bundesnetzagentur-bestaetigt-netzentwicklungsplan-strom-2037-2045.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-parlament-psr-psd3-zahlungsbetrug-haftung-banken-plattformen/",
+      "sourceFile": "2026-12-16-eu-parlament-psr-psd3-zahlungsbetrug-haftung-banken-plattformen.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -439,19 +452,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-fusionsleitlinien-2027-skalierung-innovation/",
       "sourceFile": "2026-12-07-eu-fusionsleitlinien-2027-skalierung-innovation.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Baugesetzbuch: Koalition gibt Wohnungsbau bundesweit Vorrang",
-      "slug": "baugb-novelle-koalitionseinigung-vorrang-wohnungsbau",
-      "date": "2026-12-04",
-      "updated": "2026-12-04",
-      "category": "Regulierung",
-      "teaser": "Regulierung: „Baugesetzbuch: Koalition gibt Wohnungsbau bundesweit Vorrang“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/baugb-novelle-koalitionseinigung-vorrang-wohnungsbau/",
-      "sourceFile": "2026-12-04-baugb-novelle-koalitionseinigung-vorrang-wohnungsbau.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     }

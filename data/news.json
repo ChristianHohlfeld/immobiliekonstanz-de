@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:13:06.302Z",
+  "generatedAt": "2026-12-18T04:13:05.361Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -19,24 +19,24 @@
     "Finanzen": 0
   },
   "countsMatchingBeforeLimit": {
-    "Wohnungswirtschaft": 70,
+    "Wohnungswirtschaft": 72,
     "Makler": 48,
-    "Regulierung": 38,
-    "Energie": 96
+    "Regulierung": 39,
+    "Energie": 97
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 94,
+      "KI": 95,
       "Prozesse": 46
     },
-    "excludedCategoryTotal": 158,
+    "excludedCategoryTotal": 159,
     "softSpainNotMakler": 1,
     "softPureTechAi": 30,
-    "softFinanzenNotImmo": 93,
-    "softTotal": 124
+    "softFinanzenNotImmo": 95,
+    "softTotal": 126
   },
-  "totalMatching": 252,
+  "totalMatching": 256,
   "limitPerCategory": 8,
   "articles": [
     {
@@ -144,6 +144,32 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "BGH: Heizölabrechnung ohne Literangabe ist formell unwirksam – Vermieter verliert Nachzahlung",
+      "slug": "bgh-heizkostenabrechnung-einfamilienhaus-heizoel-liter-nachforderung",
+      "date": "2026-12-17",
+      "updated": "2026-12-17",
+      "category": "Wohnungswirtschaft",
+      "teaser": "Wohnungswirtschaft: „BGH: Heizölabrechnung ohne Literangabe ist formell unwirksam – Vermieter verliert Nachzahlung“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bgh-heizkostenabrechnung-einfamilienhaus-heizoel-liter-nachforderung/",
+      "sourceFile": "2026-12-17-bgh-heizkostenabrechnung-einfamilienhaus-heizoel-liter-nachforderung.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
+      "title": "Bundestag beschließt Mietrechtsreform: Bremse für Indexmieten, Regeln für möblierte Wohnungen und Kurzzeitmiete",
+      "slug": "bundestag-mietrechtsreform-indexmiete-moeblierung-kurzzeitmiete-schonfrist",
+      "date": "2026-12-17",
+      "updated": "2026-12-17",
+      "category": "Wohnungswirtschaft",
+      "teaser": "Wohnungswirtschaft: „Bundestag beschließt Mietrechtsreform: Bremse für Indexmieten, Regeln für möblierte Wohnungen…“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundestag-mietrechtsreform-indexmiete-moeblierung-kurzzeitmiete-schonfrist/",
+      "sourceFile": "2026-12-17-bundestag-mietrechtsreform-indexmiete-moeblierung-kurzzeitmiete-schonfrist.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "Dobrindt will Vergesellschaftung von Wohnungen per Bundesgesetz erschweren: Eckpunkte am Mittwoch im Kabinett",
       "slug": "dobrindt-investitionsschutzgesetz-eckpunkte-vergesellschaftung-wohnungen-kabinett",
       "date": "2026-12-16",
@@ -222,28 +248,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Bayern vergibt erstes Jahresbauprogramm: 1,15 Milliarden Euro für rund 6.300 geförderte Wohnungen 2027",
-      "slug": "bayern-jahresbauprogramm-2027-wohnraumfoerderung",
-      "date": "2026-12-09",
-      "updated": "2026-12-09",
-      "category": "Wohnungswirtschaft",
-      "teaser": "Wohnungswirtschaft: „Bayern vergibt erstes Jahresbauprogramm: 1,15 Milliarden Euro für rund 6.300 geförderte Wohnun…“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Bundesnetzagentur: Ohne neue Kraftwerke ist die Stromversorgung ab 2032 nicht mehr durchgehend sicher",
+      "slug": "bundesnetzagentur-versorgungssicherheitsmonitoring-2026-luecke-ab-2032",
+      "date": "2026-12-17",
+      "updated": "2026-12-17",
+      "category": "Energie",
+      "teaser": "Energie: „Bundesnetzagentur: Ohne neue Kraftwerke ist die Stromversorgung ab 2032 nicht mehr durchgehend sicher“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bayern-jahresbauprogramm-2027-wohnraumfoerderung/",
-      "sourceFile": "2026-12-09-bayern-jahresbauprogramm-2027-wohnraumfoerderung.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Baugewerbe: ZDB erwartet 2026 nur 195.000 fertige Wohnungen – Prognose 2027 real plus 0,5 Prozent",
-      "slug": "zdb-bauprognose-2027-wohnungsbau-195000-fertigstellungen",
-      "date": "2026-12-08",
-      "updated": "2026-12-08",
-      "category": "Wohnungswirtschaft",
-      "teaser": "Wohnungswirtschaft: „Baugewerbe: ZDB erwartet 2026 nur 195.000 fertige Wohnungen – Prognose 2027 real plus 0,5 Proz…“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/zdb-bauprognose-2027-wohnungsbau-195000-fertigstellungen/",
-      "sourceFile": "2026-12-08-zdb-bauprognose-2027-wohnungsbau-195000-fertigstellungen.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundesnetzagentur-versorgungssicherheitsmonitoring-2026-luecke-ab-2032/",
+      "sourceFile": "2026-12-17-bundesnetzagentur-versorgungssicherheitsmonitoring-2026-luecke-ab-2032.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -339,15 +352,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Frankfurt ersetzt Kohle durch Gas: Mainova nimmt Kraftwerk für 350 Millionen Euro in Betrieb",
-      "slug": "mainova-frankfurt-gaskraftwerk-ersetzt-kohle-fernwaerme-350-millionen",
-      "date": "2026-12-15",
-      "updated": "2026-12-15",
-      "category": "Energie",
-      "teaser": "Energie: „Frankfurt ersetzt Kohle durch Gas: Mainova nimmt Kraftwerk für 350 Millionen Euro in Betrieb“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "BGH: Auch Drittanbieter von Cookies können ohne Einwilligung haften",
+      "slug": "bgh-cookies-drittanbieter-haftung-einwilligung-i-zr-5-26",
+      "date": "2026-12-17",
+      "updated": "2026-12-17",
+      "category": "Regulierung",
+      "teaser": "Regulierung: „BGH: Auch Drittanbieter von Cookies können ohne Einwilligung haften“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/mainova-frankfurt-gaskraftwerk-ersetzt-kohle-fernwaerme-350-millionen/",
-      "sourceFile": "2026-12-15-mainova-frankfurt-gaskraftwerk-ersetzt-kohle-fernwaerme-350-millionen.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bgh-cookies-drittanbieter-haftung-einwilligung-i-zr-5-26/",
+      "sourceFile": "2026-12-17-bgh-cookies-drittanbieter-haftung-einwilligung-i-zr-5-26.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -439,19 +452,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-kommission-diversifyeu-magnete-wechselrichter/",
       "sourceFile": "2026-12-09-eu-kommission-diversifyeu-magnete-wechselrichter.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Neue EU-Fusionsleitlinien: Brüssel berücksichtigt ab 2027 Größe, Innovation und Resilienz",
-      "slug": "eu-fusionsleitlinien-2027-skalierung-innovation",
-      "date": "2026-12-07",
-      "updated": "2026-12-07",
-      "category": "Regulierung",
-      "teaser": "Regulierung: „Neue EU-Fusionsleitlinien: Brüssel berücksichtigt ab 2027 Größe, Innovation und Resilienz“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-fusionsleitlinien-2027-skalierung-innovation/",
-      "sourceFile": "2026-12-07-eu-fusionsleitlinien-2027-skalierung-innovation.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     }

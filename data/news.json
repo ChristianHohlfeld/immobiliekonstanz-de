@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:13:05.361Z",
+  "generatedAt": "2026-12-19T04:12:21.038Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -19,24 +19,24 @@
     "Finanzen": 0
   },
   "countsMatchingBeforeLimit": {
-    "Wohnungswirtschaft": 72,
+    "Wohnungswirtschaft": 73,
     "Makler": 48,
     "Regulierung": 39,
-    "Energie": 97
+    "Energie": 99
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 95,
+      "KI": 98,
       "Prozesse": 46
     },
-    "excludedCategoryTotal": 159,
+    "excludedCategoryTotal": 162,
     "softSpainNotMakler": 1,
     "softPureTechAi": 30,
     "softFinanzenNotImmo": 95,
     "softTotal": 126
   },
-  "totalMatching": 256,
+  "totalMatching": 259,
   "limitPerCategory": 8,
   "articles": [
     {
@@ -144,6 +144,19 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "Baugenehmigungen im Oktober: 22.500 Wohnungen, 13,5 Prozent mehr als im Vorjahr",
+      "slug": "baugenehmigungen-oktober-2026-22500-wohnungen",
+      "date": "2026-12-18",
+      "updated": "2026-12-18",
+      "category": "Wohnungswirtschaft",
+      "teaser": "Wohnungswirtschaft: „Baugenehmigungen im Oktober: 22.500 Wohnungen, 13,5 Prozent mehr als im Vorjahr“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/baugenehmigungen-oktober-2026-22500-wohnungen/",
+      "sourceFile": "2026-12-18-baugenehmigungen-oktober-2026-22500-wohnungen.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "BGH: Heizölabrechnung ohne Literangabe ist formell unwirksam – Vermieter verliert Nachzahlung",
       "slug": "bgh-heizkostenabrechnung-einfamilienhaus-heizoel-liter-nachforderung",
       "date": "2026-12-17",
@@ -235,15 +248,28 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Bundestag beschließt BauGB-Novelle: Wohnungsbau wird überragendes öffentliches Interesse",
-      "slug": "bundestag-beschliesst-baugb-novelle-vorrang-wohnungsbau",
-      "date": "2026-12-11",
-      "updated": "2026-12-11",
-      "category": "Wohnungswirtschaft",
-      "teaser": "Wohnungswirtschaft: „Bundestag beschließt BauGB-Novelle: Wohnungsbau wird überragendes öffentliches Interesse“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Bundesrat billigt EEG-Novelle und Netzanschlusspaket: Jetzt fehlt noch die EU-Genehmigung",
+      "slug": "bundesrat-billigt-eeg-novelle-netzanschlusspaket-eu-genehmigung",
+      "date": "2026-12-18",
+      "updated": "2026-12-18",
+      "category": "Energie",
+      "teaser": "Energie: „Bundesrat billigt EEG-Novelle und Netzanschlusspaket: Jetzt fehlt noch die EU-Genehmigung“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundestag-beschliesst-baugb-novelle-vorrang-wohnungsbau/",
-      "sourceFile": "2026-12-11-bundestag-beschliesst-baugb-novelle-vorrang-wohnungsbau.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundesrat-billigt-eeg-novelle-netzanschlusspaket-eu-genehmigung/",
+      "sourceFile": "2026-12-18-bundesrat-billigt-eeg-novelle-netzanschlusspaket-eu-genehmigung.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
+      "title": "Bundesrat billigt Spritpreisdeckel: Höchstpreise für Benzin und Diesel greifen ab 6. Januar",
+      "slug": "bundesrat-billigt-spritpreisdeckel-start-6-januar-2027",
+      "date": "2026-12-18",
+      "updated": "2026-12-18",
+      "category": "Energie",
+      "teaser": "Energie: „Bundesrat billigt Spritpreisdeckel: Höchstpreise für Benzin und Diesel greifen ab 6. Januar“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundesrat-billigt-spritpreisdeckel-start-6-januar-2027/",
+      "sourceFile": "2026-12-18-bundesrat-billigt-spritpreisdeckel-start-6-januar-2027.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -322,32 +348,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundesnetzagentur-redispatch-aufwendungsersatz-verteilnetz-mischpreis-festlegung/",
       "sourceFile": "2026-12-15-bundesnetzagentur-redispatch-aufwendungsersatz-verteilnetz-mischpreis-festlegung.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Bund sichert 13 Industrieprojekten bis zu 4,92 Milliarden Euro für den Klimaumbau zu",
-      "slug": "co2-differenzvertraege-2026-13-industrieprojekte-492-milliarden",
-      "date": "2026-12-15",
-      "updated": "2026-12-15",
-      "category": "Energie",
-      "teaser": "Energie: „Bund sichert 13 Industrieprojekten bis zu 4,92 Milliarden Euro für den Klimaumbau zu“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/co2-differenzvertraege-2026-13-industrieprojekte-492-milliarden/",
-      "sourceFile": "2026-12-15-co2-differenzvertraege-2026-13-industrieprojekte-492-milliarden.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Erneuerbare decken 2026 rund 59 Prozent des Stromverbrauchs: Zwei Auswertungen, ein Rekord",
-      "slug": "erneuerbare-59-prozent-stromverbrauch-2026-umweltbundesamt-bdew-zsw",
-      "date": "2026-12-15",
-      "updated": "2026-12-15",
-      "category": "Energie",
-      "teaser": "Energie: „Erneuerbare decken 2026 rund 59 Prozent des Stromverbrauchs: Zwei Auswertungen, ein Rekord“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/erneuerbare-59-prozent-stromverbrauch-2026-umweltbundesamt-bdew-zsw/",
-      "sourceFile": "2026-12-15-erneuerbare-59-prozent-stromverbrauch-2026-umweltbundesamt-bdew-zsw.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },

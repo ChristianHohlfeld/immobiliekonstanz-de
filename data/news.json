@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:12:21.038Z",
+  "generatedAt": "2026-12-20T04:12:23.823Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -21,22 +21,22 @@
   "countsMatchingBeforeLimit": {
     "Wohnungswirtschaft": 73,
     "Makler": 48,
-    "Regulierung": 39,
-    "Energie": 99
+    "Regulierung": 40,
+    "Energie": 100
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 98,
+      "KI": 100,
       "Prozesse": 46
     },
-    "excludedCategoryTotal": 162,
+    "excludedCategoryTotal": 164,
     "softSpainNotMakler": 1,
     "softPureTechAi": 30,
-    "softFinanzenNotImmo": 95,
-    "softTotal": 126
+    "softFinanzenNotImmo": 96,
+    "softTotal": 127
   },
-  "totalMatching": 259,
+  "totalMatching": 261,
   "limitPerCategory": 8,
   "articles": [
     {
@@ -248,6 +248,19 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "Erdkabel-Vorrang fällt: Neue Stromautobahnen werden künftig als Freileitung gebaut",
+      "slug": "bundesrat-erdkabelvorrang-faellt-freileitungen-stromautobahnen",
+      "date": "2026-12-19",
+      "updated": "2026-12-19",
+      "category": "Energie",
+      "teaser": "Energie: „Erdkabel-Vorrang fällt: Neue Stromautobahnen werden künftig als Freileitung gebaut“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundesrat-erdkabelvorrang-faellt-freileitungen-stromautobahnen/",
+      "sourceFile": "2026-12-19-bundesrat-erdkabelvorrang-faellt-freileitungen-stromautobahnen.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "Bundesrat billigt EEG-Novelle und Netzanschlusspaket: Jetzt fehlt noch die EU-Genehmigung",
       "slug": "bundesrat-billigt-eeg-novelle-netzanschlusspaket-eu-genehmigung",
       "date": "2026-12-18",
@@ -339,15 +352,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Abgeregelte Wind- und Solaranlagen: Bundesnetzagentur legt Formel für die Entschädigung fest",
-      "slug": "bundesnetzagentur-redispatch-aufwendungsersatz-verteilnetz-mischpreis-festlegung",
-      "date": "2026-12-15",
-      "updated": "2026-12-15",
-      "category": "Energie",
-      "teaser": "Energie: „Abgeregelte Wind- und Solaranlagen: Bundesnetzagentur legt Formel für die Entschädigung fest“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Bundestag beschließt IP-Adressen-Speicherung: Internetanbieter müssen drei Monate speichern",
+      "slug": "bundestag-beschliesst-ip-adressen-speicherpflicht-drei-monate",
+      "date": "2026-12-19",
+      "updated": "2026-12-19",
+      "category": "Regulierung",
+      "teaser": "Regulierung: „Bundestag beschließt IP-Adressen-Speicherung: Internetanbieter müssen drei Monate speichern“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundesnetzagentur-redispatch-aufwendungsersatz-verteilnetz-mischpreis-festlegung/",
-      "sourceFile": "2026-12-15-bundesnetzagentur-redispatch-aufwendungsersatz-verteilnetz-mischpreis-festlegung.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundestag-beschliesst-ip-adressen-speicherpflicht-drei-monate/",
+      "sourceFile": "2026-12-19-bundestag-beschliesst-ip-adressen-speicherpflicht-drei-monate.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -439,19 +452,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundestag-wohngeldreform-2027-nullrunde/",
       "sourceFile": "2026-12-11-bundestag-wohngeldreform-2027-nullrunde.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "EU-Kommission legt Instrument gegen Lieferabhängigkeiten vor – Dauermagnete und Wechselrichter zuerst",
-      "slug": "eu-kommission-diversifyeu-magnete-wechselrichter",
-      "date": "2026-12-09",
-      "updated": "2026-12-09",
-      "category": "Regulierung",
-      "teaser": "Regulierung: „EU-Kommission legt Instrument gegen Lieferabhängigkeiten vor – Dauermagnete und Wechselrichter zuerst“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-kommission-diversifyeu-magnete-wechselrichter/",
-      "sourceFile": "2026-12-09-eu-kommission-diversifyeu-magnete-wechselrichter.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     }

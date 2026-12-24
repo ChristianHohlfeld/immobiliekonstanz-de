@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T04:13:14.917Z",
+  "generatedAt": "2026-12-24T04:13:28.659Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -20,25 +20,38 @@
   },
   "countsMatchingBeforeLimit": {
     "Wohnungswirtschaft": 73,
-    "Makler": 48,
+    "Makler": 49,
     "Regulierung": 40,
     "Energie": 100
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 100,
+      "KI": 102,
       "Prozesse": 46
     },
-    "excludedCategoryTotal": 164,
+    "excludedCategoryTotal": 166,
     "softSpainNotMakler": 1,
     "softPureTechAi": 30,
     "softFinanzenNotImmo": 96,
     "softTotal": 127
   },
-  "totalMatching": 261,
+  "totalMatching": 262,
   "limitPerCategory": 8,
   "articles": [
+    {
+      "title": "Häuserpreisindex Q3 2026: Wohnimmobilien erstmals seit zwei Jahren günstiger",
+      "slug": "destatis-wohnimmobilienpreise-q3-2026-erstmals-minus",
+      "date": "2026-12-23",
+      "updated": "2026-12-23",
+      "category": "Makler",
+      "teaser": "Makler: „Häuserpreisindex Q3 2026: Wohnimmobilien erstmals seit zwei Jahren günstiger“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/destatis-wohnimmobilienpreise-q3-2026-erstmals-minus/",
+      "sourceFile": "2026-12-23-destatis-wohnimmobilienpreise-q3-2026-erstmals-minus.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
     {
       "title": "Häuser gehen im Schnitt 5,3 Prozent unter Angebotspreis weg – Preisindizes erfassen geplatzte Verhandlungen nicht",
       "slug": "immobilien-preisnachlass-interhyp-angebotspreis-abschluss-indizes",
@@ -127,19 +140,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/premiumimmobilien-top7-q3-2026/",
       "sourceFile": "2026-11-14-premiumimmobilien-top7-q3-2026.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Empirica: Immobilien-Blasenrisiko sinkt auf 262 Kreise",
-      "slug": "empirica-blasenindex-q3-2026",
-      "date": "2026-11-13",
-      "updated": "2026-11-13",
-      "category": "Makler",
-      "teaser": "Makler: „Empirica: Immobilien-Blasenrisiko sinkt auf 262 Kreise“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/empirica-blasenindex-q3-2026/",
-      "sourceFile": "2026-11-13-empirica-blasenindex-q3-2026.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },

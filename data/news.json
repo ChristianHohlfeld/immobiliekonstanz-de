@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:13:28.659Z",
+  "generatedAt": "2026-12-25T04:13:27.662Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -19,26 +19,39 @@
     "Finanzen": 0
   },
   "countsMatchingBeforeLimit": {
-    "Wohnungswirtschaft": 73,
-    "Makler": 49,
+    "Wohnungswirtschaft": 74,
+    "Makler": 50,
     "Regulierung": 40,
-    "Energie": 100
+    "Energie": 101
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 102,
-      "Prozesse": 46
+      "KI": 104,
+      "Prozesse": 47
     },
-    "excludedCategoryTotal": 166,
+    "excludedCategoryTotal": 169,
     "softSpainNotMakler": 1,
-    "softPureTechAi": 30,
-    "softFinanzenNotImmo": 96,
-    "softTotal": 127
+    "softPureTechAi": 32,
+    "softFinanzenNotImmo": 99,
+    "softTotal": 132
   },
-  "totalMatching": 262,
+  "totalMatching": 265,
   "limitPerCategory": 8,
   "articles": [
+    {
+      "title": "DIW: Immobilienpreise steigen bis 2029 nur moderat, auf dem Land stärker als in Metropolen",
+      "slug": "diw-prognose-immobilienpreise-mieten-bis-2029-land-staerker-als-metropolen",
+      "date": "2026-12-24",
+      "updated": "2026-12-24",
+      "category": "Makler",
+      "teaser": "Makler: „DIW: Immobilienpreise steigen bis 2029 nur moderat, auf dem Land stärker als in Metropolen“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/diw-prognose-immobilienpreise-mieten-bis-2029-land-staerker-als-metropolen/",
+      "sourceFile": "2026-12-24-diw-prognose-immobilienpreise-mieten-bis-2029-land-staerker-als-metropolen.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
     {
       "title": "Häuserpreisindex Q3 2026: Wohnimmobilien erstmals seit zwei Jahren günstiger",
       "slug": "destatis-wohnimmobilienpreise-q3-2026-erstmals-minus",
@@ -131,15 +144,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Premiumwohnungen in den Top-7-Städten werden 7,6 Prozent günstiger angeboten",
-      "slug": "premiumimmobilien-top7-q3-2026",
-      "date": "2026-11-14",
-      "updated": "2026-11-14",
-      "category": "Makler",
-      "teaser": "Makler: „Premiumwohnungen in den Top-7-Städten werden 7,6 Prozent günstiger angeboten“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "IW: Alternder Bauüberhang bremst den Wohnungsbau bis 2027",
+      "slug": "iw-alternder-bauueberhang-wohnungsbau-190000-fertigstellungen",
+      "date": "2026-12-24",
+      "updated": "2026-12-24",
+      "category": "Wohnungswirtschaft",
+      "teaser": "Wohnungswirtschaft: „IW: Alternder Bauüberhang bremst den Wohnungsbau bis 2027“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/premiumimmobilien-top7-q3-2026/",
-      "sourceFile": "2026-11-14-premiumimmobilien-top7-q3-2026.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/iw-alternder-bauueberhang-wohnungsbau-190000-fertigstellungen/",
+      "sourceFile": "2026-12-24-iw-alternder-bauueberhang-wohnungsbau-190000-fertigstellungen.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -235,15 +248,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Wohnungslosenbericht 2026: Rund 520.000 Menschen ohne eigene Wohnung – leichter Rückgang",
-      "slug": "wohnungslosenbericht-2026-520000-wohnungslose",
-      "date": "2026-12-12",
-      "updated": "2026-12-12",
-      "category": "Wohnungswirtschaft",
-      "teaser": "Wohnungswirtschaft: „Wohnungslosenbericht 2026: Rund 520.000 Menschen ohne eigene Wohnung – leichter Rückgang“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Gasversorgung im Winter: Speicher bei 45 Prozent, Zusatzoptionen für Januar",
+      "slug": "gasversorgung-winter-speicher-45-prozent-the-januar-optionen",
+      "date": "2026-12-24",
+      "updated": "2026-12-24",
+      "category": "Energie",
+      "teaser": "Energie: „Gasversorgung im Winter: Speicher bei 45 Prozent, Zusatzoptionen für Januar“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/wohnungslosenbericht-2026-520000-wohnungslose/",
-      "sourceFile": "2026-12-12-wohnungslosenbericht-2026-520000-wohnungslose.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/gasversorgung-winter-speicher-45-prozent-the-januar-optionen/",
+      "sourceFile": "2026-12-24-gasversorgung-winter-speicher-45-prozent-the-januar-optionen.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -335,19 +348,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/reiche-gaslieferanten-speicherpflicht-sanktionen-eu-energiesicherheitsverordnung/",
       "sourceFile": "2026-12-16-reiche-gaslieferanten-speicherpflicht-sanktionen-eu-energiesicherheitsverordnung.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Dampf statt Abregelung: BASF und 50Hertz nehmen Elektrokessel in Schwarzheide in Betrieb",
-      "slug": "basf-50hertz-schwarzheide-power-to-heat-oekostrom-dampf",
-      "date": "2026-12-15",
-      "updated": "2026-12-15",
-      "category": "Energie",
-      "teaser": "Energie: „Dampf statt Abregelung: BASF und 50Hertz nehmen Elektrokessel in Schwarzheide in Betrieb“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/basf-50hertz-schwarzheide-power-to-heat-oekostrom-dampf/",
-      "sourceFile": "2026-12-15-basf-50hertz-schwarzheide-power-to-heat-oekostrom-dampf.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },

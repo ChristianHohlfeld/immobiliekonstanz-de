@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:13:27.662Z",
+  "generatedAt": "2026-12-26T04:12:44.059Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -19,10 +19,10 @@
     "Finanzen": 0
   },
   "countsMatchingBeforeLimit": {
-    "Wohnungswirtschaft": 74,
-    "Makler": 50,
-    "Regulierung": 40,
-    "Energie": 101
+    "Wohnungswirtschaft": 75,
+    "Makler": 51,
+    "Regulierung": 41,
+    "Energie": 102
   },
   "dropped": {
     "byExcludedCategory": {
@@ -36,9 +36,22 @@
     "softFinanzenNotImmo": 99,
     "softTotal": 132
   },
-  "totalMatching": 265,
+  "totalMatching": 269,
   "limitPerCategory": 8,
   "articles": [
+    {
+      "title": "Neue Energieausweis-Muster ab 1. Januar: Was Makler in Anzeigen ändern müssen",
+      "slug": "neue-energieausweis-muster-ab-2027-makler-anzeigen",
+      "date": "2026-12-25",
+      "updated": "2026-12-25",
+      "category": "Makler",
+      "teaser": "Makler: „Neue Energieausweis-Muster ab 1. Januar: Was Makler in Anzeigen ändern müssen“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/neue-energieausweis-muster-ab-2027-makler-anzeigen/",
+      "sourceFile": "2026-12-25-neue-energieausweis-muster-ab-2027-makler-anzeigen.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
     {
       "title": "DIW: Immobilienpreise steigen bis 2029 nur moderat, auf dem Land stärker als in Metropolen",
       "slug": "diw-prognose-immobilienpreise-mieten-bis-2029-land-staerker-als-metropolen",
@@ -131,15 +144,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Grunderwerbsteuer: Finanzministerium will Share Deals über Erwerbergruppen ab Juli 2027 erfassen",
-      "slug": "grunderwerbsteuer-share-deals-referentenentwurf",
-      "date": "2026-11-26",
-      "updated": "2026-11-26",
-      "category": "Makler",
-      "teaser": "Makler: „Grunderwerbsteuer: Finanzministerium will Share Deals über Erwerbergruppen ab Juli 2027 erfassen“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Ladeinfrastruktur: Was die GEIG-Novelle ab 1. Januar für Wohngebäude verlangt",
+      "slug": "geig-novelle-ladeinfrastruktur-ab-1-januar-2027-wohngebaeude",
+      "date": "2026-12-25",
+      "updated": "2026-12-25",
+      "category": "Wohnungswirtschaft",
+      "teaser": "Wohnungswirtschaft: „Ladeinfrastruktur: Was die GEIG-Novelle ab 1. Januar für Wohngebäude verlangt“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/grunderwerbsteuer-share-deals-referentenentwurf/",
-      "sourceFile": "2026-11-26-grunderwerbsteuer-share-deals-referentenentwurf.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/geig-novelle-ladeinfrastruktur-ab-1-januar-2027-wohngebaeude/",
+      "sourceFile": "2026-12-25-geig-novelle-ladeinfrastruktur-ab-1-januar-2027-wohngebaeude.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -235,15 +248,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Bundesfinanzhof billigt Grundsteuer-Flächenmodelle in Hessen und Hamburg",
-      "slug": "bfh-grundsteuer-hessen-hamburg-flaechenmodelle-verfassungsgemaess",
-      "date": "2026-12-12",
-      "updated": "2026-12-12",
-      "category": "Wohnungswirtschaft",
-      "teaser": "Wohnungswirtschaft: „Bundesfinanzhof billigt Grundsteuer-Flächenmodelle in Hessen und Hamburg“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Netzentgelte ab 2029: Bundesnetzagentur legt AgNes fest – Prosumer und Erzeuger zahlen mehr",
+      "slug": "bundesnetzagentur-agnes-netzentgelte-ab-2029-festgelegt",
+      "date": "2026-12-25",
+      "updated": "2026-12-25",
+      "category": "Energie",
+      "teaser": "Energie: „Netzentgelte ab 2029: Bundesnetzagentur legt AgNes fest – Prosumer und Erzeuger zahlen mehr“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bfh-grundsteuer-hessen-hamburg-flaechenmodelle-verfassungsgemaess/",
-      "sourceFile": "2026-12-12-bfh-grundsteuer-hessen-hamburg-flaechenmodelle-verfassungsgemaess.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundesnetzagentur-agnes-netzentgelte-ab-2029-festgelegt/",
+      "sourceFile": "2026-12-25-bundesnetzagentur-agnes-netzentgelte-ab-2029-festgelegt.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -339,15 +352,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Leere Gasspeicher: Wirtschaftsministerium will Lieferanten mit Sanktionen zum Einspeichern verpflichten",
-      "slug": "reiche-gaslieferanten-speicherpflicht-sanktionen-eu-energiesicherheitsverordnung",
-      "date": "2026-12-16",
-      "updated": "2026-12-16",
-      "category": "Energie",
-      "teaser": "Energie: „Leere Gasspeicher: Wirtschaftsministerium will Lieferanten mit Sanktionen zum Einspeichern verpflichten“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Was sich ab Januar 2027 für Vermieter, Verwalter und Unternehmen ändert",
+      "slug": "neuregelungen-januar-2027-wohnungswirtschaft-vermieter-unternehmen",
+      "date": "2026-12-25",
+      "updated": "2026-12-25",
+      "category": "Regulierung",
+      "teaser": "Regulierung: „Was sich ab Januar 2027 für Vermieter, Verwalter und Unternehmen ändert“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/reiche-gaslieferanten-speicherpflicht-sanktionen-eu-energiesicherheitsverordnung/",
-      "sourceFile": "2026-12-16-reiche-gaslieferanten-speicherpflicht-sanktionen-eu-energiesicherheitsverordnung.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/neuregelungen-januar-2027-wohnungswirtschaft-vermieter-unternehmen/",
+      "sourceFile": "2026-12-25-neuregelungen-januar-2027-wohnungswirtschaft-vermieter-unternehmen.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -439,19 +452,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-einigung-digitaler-euro-bargeld-annahmepflicht/",
       "sourceFile": "2026-12-12-eu-einigung-digitaler-euro-bargeld-annahmepflicht.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Bundestag beschließt Wohngeldreform: Nullrunde 2027, neue Vermögensgrenze, höherer Mindestbetrag",
-      "slug": "bundestag-wohngeldreform-2027-nullrunde",
-      "date": "2026-12-11",
-      "updated": "2026-12-11",
-      "category": "Regulierung",
-      "teaser": "Regulierung: „Bundestag beschließt Wohngeldreform: Nullrunde 2027, neue Vermögensgrenze, höherer Mindestbetrag“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundestag-wohngeldreform-2027-nullrunde/",
-      "sourceFile": "2026-12-11-bundestag-wohngeldreform-2027-nullrunde.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     }

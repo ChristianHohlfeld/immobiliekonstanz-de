@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T04:12:44.059Z",
+  "generatedAt": "2026-12-27T04:12:53.290Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -19,10 +19,10 @@
     "Finanzen": 0
   },
   "countsMatchingBeforeLimit": {
-    "Wohnungswirtschaft": 75,
+    "Wohnungswirtschaft": 76,
     "Makler": 51,
     "Regulierung": 41,
-    "Energie": 102
+    "Energie": 103
   },
   "dropped": {
     "byExcludedCategory": {
@@ -33,10 +33,10 @@
     "excludedCategoryTotal": 169,
     "softSpainNotMakler": 1,
     "softPureTechAi": 32,
-    "softFinanzenNotImmo": 99,
-    "softTotal": 132
+    "softFinanzenNotImmo": 100,
+    "softTotal": 133
   },
-  "totalMatching": 269,
+  "totalMatching": 271,
   "limitPerCategory": 8,
   "articles": [
     {
@@ -144,6 +144,19 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "Verbraucherzentralen: 2027 wird teuer – Vermieter sollen Gaspreiserhöhungen sofort an Mieter melden",
+      "slug": "verbraucherzentralen-2027-teures-jahr-vermieter-gaspreise-weitergeben",
+      "date": "2026-12-26",
+      "updated": "2026-12-26",
+      "category": "Wohnungswirtschaft",
+      "teaser": "Wohnungswirtschaft: „Verbraucherzentralen: 2027 wird teuer – Vermieter sollen Gaspreiserhöhungen sofort an Mieter m…“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/verbraucherzentralen-2027-teures-jahr-vermieter-gaspreise-weitergeben/",
+      "sourceFile": "2026-12-26-verbraucherzentralen-2027-teures-jahr-vermieter-gaspreise-weitergeben.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "Ladeinfrastruktur: Was die GEIG-Novelle ab 1. Januar für Wohngebäude verlangt",
       "slug": "geig-novelle-ladeinfrastruktur-ab-1-januar-2027-wohngebaeude",
       "date": "2026-12-25",
@@ -235,15 +248,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Mietrechtskommission übergibt rund 30 Empfehlungen an Justizministerin Hubig",
-      "slug": "mietrechtskommission-empfehlungen-hubig-mietwucher-30-prozent",
-      "date": "2026-12-14",
-      "updated": "2026-12-14",
-      "category": "Wohnungswirtschaft",
-      "teaser": "Wohnungswirtschaft: „Mietrechtskommission übergibt rund 30 Empfehlungen an Justizministerin Hubig“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "Wasserstoffnetze: Bundesnetzagentur konsultiert Kostenregeln ab 2028 – Stellungnahmen bis 21. Januar",
+      "slug": "bundesnetzagentur-wonka-wasserstoffnetzentgelte-konsultation",
+      "date": "2026-12-26",
+      "updated": "2026-12-26",
+      "category": "Energie",
+      "teaser": "Energie: „Wasserstoffnetze: Bundesnetzagentur konsultiert Kostenregeln ab 2028 – Stellungnahmen bis 21. Januar“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/mietrechtskommission-empfehlungen-hubig-mietwucher-30-prozent/",
-      "sourceFile": "2026-12-14-mietrechtskommission-empfehlungen-hubig-mietwucher-30-prozent.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundesnetzagentur-wonka-wasserstoffnetzentgelte-konsultation/",
+      "sourceFile": "2026-12-26-bundesnetzagentur-wonka-wasserstoffnetzentgelte-konsultation.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -335,19 +348,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/expertenkommission-energiewende-monitoring-2026-versorgungssicherheit-rot/",
       "sourceFile": "2026-12-16-expertenkommission-energiewende-monitoring-2026-versorgungssicherheit-rot.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Kabinett beschließt KWKG-Novelle: Förderung für Kraft-Wärme-Kopplung bis 2033, Kleinanlagen fallen heraus",
-      "slug": "kabinett-kwkg-novelle-beschlossen-kraft-waerme-kopplung-2033",
-      "date": "2026-12-16",
-      "updated": "2026-12-16",
-      "category": "Energie",
-      "teaser": "Energie: „Kabinett beschließt KWKG-Novelle: Förderung für Kraft-Wärme-Kopplung bis 2033, Kleinanlagen fallen heraus“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/kabinett-kwkg-novelle-beschlossen-kraft-waerme-kopplung-2033/",
-      "sourceFile": "2026-12-16-kabinett-kwkg-novelle-beschlossen-kraft-waerme-kopplung-2033.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },

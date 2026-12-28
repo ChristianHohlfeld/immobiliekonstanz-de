@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T04:12:53.290Z",
+  "generatedAt": "2026-12-28T04:15:28.441Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -22,21 +22,21 @@
     "Wohnungswirtschaft": 76,
     "Makler": 51,
     "Regulierung": 41,
-    "Energie": 103
+    "Energie": 104
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
       "KI": 104,
-      "Prozesse": 47
+      "Prozesse": 48
     },
-    "excludedCategoryTotal": 169,
+    "excludedCategoryTotal": 170,
     "softSpainNotMakler": 1,
     "softPureTechAi": 32,
     "softFinanzenNotImmo": 100,
     "softTotal": 133
   },
-  "totalMatching": 271,
+  "totalMatching": 272,
   "limitPerCategory": 8,
   "articles": [
     {
@@ -248,6 +248,19 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "VdK-Umfrage: 56 Prozent heizen aus Kostengründen weniger als ihnen angenehm wäre",
+      "slug": "vdk-umfrage-56-prozent-heizen-aus-kostengruenden-weniger",
+      "date": "2026-12-27",
+      "updated": "2026-12-27",
+      "category": "Energie",
+      "teaser": "Energie: „VdK-Umfrage: 56 Prozent heizen aus Kostengründen weniger als ihnen angenehm wäre“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/vdk-umfrage-56-prozent-heizen-aus-kostengruenden-weniger/",
+      "sourceFile": "2026-12-27-vdk-umfrage-56-prozent-heizen-aus-kostengruenden-weniger.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "Wasserstoffnetze: Bundesnetzagentur konsultiert Kostenregeln ab 2028 – Stellungnahmen bis 21. Januar",
       "slug": "bundesnetzagentur-wonka-wasserstoffnetzentgelte-konsultation",
       "date": "2026-12-26",
@@ -335,19 +348,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundesnetzagentur-versorgungssicherheitsmonitoring-2026-luecke-ab-2032/",
       "sourceFile": "2026-12-17-bundesnetzagentur-versorgungssicherheitsmonitoring-2026-luecke-ab-2032.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Energiewende-Bericht: Experten sehen Versorgungssicherheit auf Rot – neue Kraftwerke kommen erst ab Herbst 2031",
-      "slug": "expertenkommission-energiewende-monitoring-2026-versorgungssicherheit-rot",
-      "date": "2026-12-16",
-      "updated": "2026-12-16",
-      "category": "Energie",
-      "teaser": "Energie: „Energiewende-Bericht: Experten sehen Versorgungssicherheit auf Rot – neue Kraftwerke kommen erst ab Herbs…“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/expertenkommission-energiewende-monitoring-2026-versorgungssicherheit-rot/",
-      "sourceFile": "2026-12-16-expertenkommission-energiewende-monitoring-2026-versorgungssicherheit-rot.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },

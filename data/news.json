@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:22:35.114Z",
+  "generatedAt": "2026-12-30T04:13:23.471Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -19,26 +19,39 @@
     "Finanzen": 0
   },
   "countsMatchingBeforeLimit": {
-    "Wohnungswirtschaft": 76,
-    "Makler": 51,
+    "Wohnungswirtschaft": 77,
+    "Makler": 52,
     "Regulierung": 41,
     "Energie": 104
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 105,
+      "KI": 106,
       "Prozesse": 49
     },
-    "excludedCategoryTotal": 172,
+    "excludedCategoryTotal": 173,
     "softSpainNotMakler": 1,
-    "softPureTechAi": 33,
-    "softFinanzenNotImmo": 101,
-    "softTotal": 135
+    "softPureTechAi": 34,
+    "softFinanzenNotImmo": 103,
+    "softTotal": 138
   },
-  "totalMatching": 272,
+  "totalMatching": 274,
   "limitPerCategory": 8,
   "articles": [
+    {
+      "title": "Interhyp-IW-Index: Eigentumswohnungen trotz höherer Bauzinsen etwas erschwinglicher – München und Alpenrand unter der Schwelle",
+      "slug": "interhyp-iw-erschwinglichkeitsindex-eigentumswohnungen-139-punkte-trotz-hoeherer-bauzinsen",
+      "date": "2026-12-29",
+      "updated": "2026-12-29",
+      "category": "Makler",
+      "teaser": "Makler: „Interhyp-IW-Index: Eigentumswohnungen trotz höherer Bauzinsen etwas erschwinglicher – München und Alpenran…“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/interhyp-iw-erschwinglichkeitsindex-eigentumswohnungen-139-punkte-trotz-hoeherer-bauzinsen/",
+      "sourceFile": "2026-12-29-interhyp-iw-erschwinglichkeitsindex-eigentumswohnungen-139-punkte-trotz-hoeherer-bauzinsen.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
     {
       "title": "Neue Energieausweis-Muster ab 1. Januar: Was Makler in Anzeigen ändern müssen",
       "slug": "neue-energieausweis-muster-ab-2027-makler-anzeigen",
@@ -131,15 +144,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Prognosen für 2027: Bauzinsen bleiben um 4 Prozent, Preise bewegen sich kaum",
-      "slug": "bauzinsen-immobilienpreise-prognose-2027",
-      "date": "2026-12-06",
-      "updated": "2026-12-06",
-      "category": "Makler",
-      "teaser": "Makler: „Prognosen für 2027: Bauzinsen bleiben um 4 Prozent, Preise bewegen sich kaum“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "GDV-Naturgefahrenbilanz 2026: Unwetter verursachen 4,2 Milliarden Euro Schäden – Sachschäden fast verdoppelt",
+      "slug": "gdv-naturgefahrenbilanz-2026-unwetterschaeden-4-2-milliarden-euro",
+      "date": "2026-12-29",
+      "updated": "2026-12-29",
+      "category": "Wohnungswirtschaft",
+      "teaser": "Wohnungswirtschaft: „GDV-Naturgefahrenbilanz 2026: Unwetter verursachen 4,2 Milliarden Euro Schäden – Sachschäden f…“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bauzinsen-immobilienpreise-prognose-2027/",
-      "sourceFile": "2026-12-06-bauzinsen-immobilienpreise-prognose-2027.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/gdv-naturgefahrenbilanz-2026-unwetterschaeden-4-2-milliarden-euro/",
+      "sourceFile": "2026-12-29-gdv-naturgefahrenbilanz-2026-unwetterschaeden-4-2-milliarden-euro.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -231,19 +244,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/dobrindt-investitionsschutzgesetz-eckpunkte-vergesellschaftung-wohnungen-kabinett/",
       "sourceFile": "2026-12-16-dobrindt-investitionsschutzgesetz-eckpunkte-vergesellschaftung-wohnungen-kabinett.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "EU-Gebäuderichtlinie: Kommission schickt Deutschland und neun weiteren Staaten begründete Stellungnahme",
-      "slug": "eu-kommission-gebaeuderichtlinie-begruendete-stellungnahme-deutschland-zwei-monate",
-      "date": "2026-12-16",
-      "updated": "2026-12-16",
-      "category": "Wohnungswirtschaft",
-      "teaser": "Wohnungswirtschaft: „EU-Gebäuderichtlinie: Kommission schickt Deutschland und neun weiteren Staaten begründete Stel…“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-kommission-gebaeuderichtlinie-begruendete-stellungnahme-deutschland-zwei-monate/",
-      "sourceFile": "2026-12-16-eu-kommission-gebaeuderichtlinie-begruendete-stellungnahme-deutschland-zwei-monate.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },

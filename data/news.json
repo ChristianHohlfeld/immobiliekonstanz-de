@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:13:23.471Z",
+  "generatedAt": "2026-12-31T04:13:35.383Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -21,22 +21,22 @@
   "countsMatchingBeforeLimit": {
     "Wohnungswirtschaft": 77,
     "Makler": 52,
-    "Regulierung": 41,
-    "Energie": 104
+    "Regulierung": 42,
+    "Energie": 105
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 106,
-      "Prozesse": 49
+      "KI": 107,
+      "Prozesse": 50
     },
-    "excludedCategoryTotal": 173,
+    "excludedCategoryTotal": 175,
     "softSpainNotMakler": 1,
     "softPureTechAi": 34,
-    "softFinanzenNotImmo": 103,
-    "softTotal": 138
+    "softFinanzenNotImmo": 104,
+    "softTotal": 139
   },
-  "totalMatching": 274,
+  "totalMatching": 276,
   "limitPerCategory": 8,
   "articles": [
     {
@@ -248,6 +248,19 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "Spritpreise vor dem Jahreswechsel: Tankrabatt endet, ADAC rechnet mit rund 17 Cent Aufschlag",
+      "slug": "spritpreise-neujahr-tankrabatt-endet-adac-17-cent",
+      "date": "2026-12-30",
+      "updated": "2026-12-30",
+      "category": "Energie",
+      "teaser": "Energie: „Spritpreise vor dem Jahreswechsel: Tankrabatt endet, ADAC rechnet mit rund 17 Cent Aufschlag“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/spritpreise-neujahr-tankrabatt-endet-adac-17-cent/",
+      "sourceFile": "2026-12-30-spritpreise-neujahr-tankrabatt-endet-adac-17-cent.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "VdK-Umfrage: 56 Prozent heizen aus Kostengründen weniger als ihnen angenehm wäre",
       "slug": "vdk-umfrage-56-prozent-heizen-aus-kostengruenden-weniger",
       "date": "2026-12-27",
@@ -339,15 +352,15 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
-      "title": "Bundesnetzagentur: Ohne neue Kraftwerke ist die Stromversorgung ab 2032 nicht mehr durchgehend sicher",
-      "slug": "bundesnetzagentur-versorgungssicherheitsmonitoring-2026-luecke-ab-2032",
-      "date": "2026-12-17",
-      "updated": "2026-12-17",
-      "category": "Energie",
-      "teaser": "Energie: „Bundesnetzagentur: Ohne neue Kraftwerke ist die Stromversorgung ab 2032 nicht mehr durchgehend sicher“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "title": "US-Chip-Exportgesetz wird ohne Trumps Unterschrift wirksam – Blackwell-Chips dürfen nicht mehr nach China",
+      "slug": "usa-chip-exportgesetz-wird-ohne-trumps-unterschrift-gesetz-blackwell-china",
+      "date": "2026-12-30",
+      "updated": "2026-12-30",
+      "category": "Regulierung",
+      "teaser": "Regulierung: „US-Chip-Exportgesetz wird ohne Trumps Unterschrift wirksam – Blackwell-Chips dürfen nicht mehr nach C…“ — Quelle: Digitalisierungsplanung Aktuell.",
       "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundesnetzagentur-versorgungssicherheitsmonitoring-2026-luecke-ab-2032/",
-      "sourceFile": "2026-12-17-bundesnetzagentur-versorgungssicherheitsmonitoring-2026-luecke-ab-2032.md",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/usa-chip-exportgesetz-wird-ohne-trumps-unterschrift-gesetz-blackwell-china/",
+      "sourceFile": "2026-12-30-usa-chip-exportgesetz-wird-ohne-trumps-unterschrift-gesetz-blackwell-china.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
@@ -439,19 +452,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/frankreich-meta-275-millionen-euro-werbepruefung-adloox-kartellstrafe/",
       "sourceFile": "2026-12-15-frankreich-meta-275-millionen-euro-werbepruefung-adloox-kartellstrafe.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Digitaler Euro: Rat und EU-Parlament einigen sich auf Rechtsrahmen und Bargeld-Annahmepflicht",
-      "slug": "eu-einigung-digitaler-euro-bargeld-annahmepflicht",
-      "date": "2026-12-12",
-      "updated": "2026-12-12",
-      "category": "Regulierung",
-      "teaser": "Regulierung: „Digitaler Euro: Rat und EU-Parlament einigen sich auf Rechtsrahmen und Bargeld-Annahmepflicht“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/eu-einigung-digitaler-euro-bargeld-annahmepflicht/",
-      "sourceFile": "2026-12-12-eu-einigung-digitaler-euro-bargeld-annahmepflicht.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     }

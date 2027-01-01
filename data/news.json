@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T04:13:35.383Z",
+  "generatedAt": "2027-01-01T04:13:31.488Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -22,21 +22,21 @@
     "Wohnungswirtschaft": 77,
     "Makler": 52,
     "Regulierung": 42,
-    "Energie": 105
+    "Energie": 106
   },
   "dropped": {
     "byExcludedCategory": {
       "Automatisierung": 18,
-      "KI": 107,
+      "KI": 108,
       "Prozesse": 50
     },
-    "excludedCategoryTotal": 175,
+    "excludedCategoryTotal": 176,
     "softSpainNotMakler": 1,
     "softPureTechAi": 34,
     "softFinanzenNotImmo": 104,
     "softTotal": 139
   },
-  "totalMatching": 276,
+  "totalMatching": 277,
   "limitPerCategory": 8,
   "articles": [
     {
@@ -248,6 +248,19 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "Gasspeicher bei gut 45 Prozent: SPD-Fraktionschef Miersch greift Reiche an – kein neuer Tankrabatt",
+      "slug": "miersch-kritisiert-reiche-gasspeicher-45-prozent-kein-neuer-tankrabatt",
+      "date": "2026-12-31",
+      "updated": "2026-12-31",
+      "category": "Energie",
+      "teaser": "Energie: „Gasspeicher bei gut 45 Prozent: SPD-Fraktionschef Miersch greift Reiche an – kein neuer Tankrabatt“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/miersch-kritisiert-reiche-gasspeicher-45-prozent-kein-neuer-tankrabatt/",
+      "sourceFile": "2026-12-31-miersch-kritisiert-reiche-gasspeicher-45-prozent-kein-neuer-tankrabatt.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "Spritpreise vor dem Jahreswechsel: Tankrabatt endet, ADAC rechnet mit rund 17 Cent Aufschlag",
       "slug": "spritpreise-neujahr-tankrabatt-endet-adac-17-cent",
       "date": "2026-12-30",
@@ -335,19 +348,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundesrat-billigt-eeg-novelle-netzanschlusspaket-eu-genehmigung/",
       "sourceFile": "2026-12-18-bundesrat-billigt-eeg-novelle-netzanschlusspaket-eu-genehmigung.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Bundesrat billigt Spritpreisdeckel: Höchstpreise für Benzin und Diesel greifen ab 6. Januar",
-      "slug": "bundesrat-billigt-spritpreisdeckel-start-6-januar-2027",
-      "date": "2026-12-18",
-      "updated": "2026-12-18",
-      "category": "Energie",
-      "teaser": "Energie: „Bundesrat billigt Spritpreisdeckel: Höchstpreise für Benzin und Diesel greifen ab 6. Januar“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundesrat-billigt-spritpreisdeckel-start-6-januar-2027/",
-      "sourceFile": "2026-12-18-bundesrat-billigt-spritpreisdeckel-start-6-januar-2027.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },

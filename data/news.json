@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:13:31.488Z",
+  "generatedAt": "2027-01-02T04:13:09.301Z",
   "source": "ChristianHohlfeld/aktuell.digitalisierungsplanung.de",
   "sourceLabel": "Digitalisierungsplanung Aktuell",
   "sourceHome": "https://aktuell.digitalisierungsplanung.de/",
@@ -22,7 +22,7 @@
     "Wohnungswirtschaft": 77,
     "Makler": 52,
     "Regulierung": 42,
-    "Energie": 106
+    "Energie": 107
   },
   "dropped": {
     "byExcludedCategory": {
@@ -36,7 +36,7 @@
     "softFinanzenNotImmo": 104,
     "softTotal": 139
   },
-  "totalMatching": 277,
+  "totalMatching": 278,
   "limitPerCategory": 8,
   "articles": [
     {
@@ -248,6 +248,19 @@
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
     {
+      "title": "Tankrabatt ausgelaufen: Spritpreise springen zum Jahresstart um knapp 17 Cent – E10 über 2 Euro",
+      "slug": "tankrabatt-ausgelaufen-spritpreise-springen-um-17-cent-e10-ueber-2-euro",
+      "date": "2027-01-01",
+      "updated": "2027-01-01",
+      "category": "Energie",
+      "teaser": "Energie: „Tankrabatt ausgelaufen: Spritpreise springen zum Jahresstart um knapp 17 Cent – E10 über 2 Euro“ — Quelle: Digitalisierungsplanung Aktuell.",
+      "author": "Christian Heinrich Hohlfeld",
+      "url": "https://aktuell.digitalisierungsplanung.de/artikel/tankrabatt-ausgelaufen-spritpreise-springen-um-17-cent-e10-ueber-2-euro/",
+      "sourceFile": "2027-01-01-tankrabatt-ausgelaufen-spritpreise-springen-um-17-cent-e10-ueber-2-euro.md",
+      "source": "Digitalisierungsplanung Aktuell",
+      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
+    },
+    {
       "title": "Gasspeicher bei gut 45 Prozent: SPD-Fraktionschef Miersch greift Reiche an – kein neuer Tankrabatt",
       "slug": "miersch-kritisiert-reiche-gasspeicher-45-prozent-kein-neuer-tankrabatt",
       "date": "2026-12-31",
@@ -335,19 +348,6 @@
       "author": "Christian Heinrich Hohlfeld",
       "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundesrat-erdkabelvorrang-faellt-freileitungen-stromautobahnen/",
       "sourceFile": "2026-12-19-bundesrat-erdkabelvorrang-faellt-freileitungen-stromautobahnen.md",
-      "source": "Digitalisierungsplanung Aktuell",
-      "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
-    },
-    {
-      "title": "Bundesrat billigt EEG-Novelle und Netzanschlusspaket: Jetzt fehlt noch die EU-Genehmigung",
-      "slug": "bundesrat-billigt-eeg-novelle-netzanschlusspaket-eu-genehmigung",
-      "date": "2026-12-18",
-      "updated": "2026-12-18",
-      "category": "Energie",
-      "teaser": "Energie: „Bundesrat billigt EEG-Novelle und Netzanschlusspaket: Jetzt fehlt noch die EU-Genehmigung“ — Quelle: Digitalisierungsplanung Aktuell.",
-      "author": "Christian Heinrich Hohlfeld",
-      "url": "https://aktuell.digitalisierungsplanung.de/artikel/bundesrat-billigt-eeg-novelle-netzanschlusspaket-eu-genehmigung/",
-      "sourceFile": "2026-12-18-bundesrat-billigt-eeg-novelle-netzanschlusspaket-eu-genehmigung.md",
       "source": "Digitalisierungsplanung Aktuell",
       "sourceUrl": "https://aktuell.digitalisierungsplanung.de/"
     },
